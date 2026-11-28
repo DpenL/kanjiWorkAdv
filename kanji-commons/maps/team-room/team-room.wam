@@ -1,0 +1,609 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./team-room.tmj",
+ "entities": {
+  "4ca9930f-bb74-5be9-b378-82d70feb6624": {
+   "x": 288,
+   "y": 192,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Table 224x96:#dacaa9:Down"
+   }
+  },
+  "0d94d857-ad18-50b9-a148-f55ecccd01fe": {
+   "x": 320,
+   "y": 152,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Office armchair:#B86E48:Down"
+   }
+  },
+  "d2f88132-03f9-509e-b9db-b0e60c22d2ed": {
+   "x": 320,
+   "y": 256,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Office armchair:#B86E48:Up"
+   }
+  },
+  "f97840f0-f6b7-5eba-ba08-6e26e08de075": {
+   "x": 384,
+   "y": 152,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Office armchair:#B86E48:Down"
+   }
+  },
+  "51f4d214-8b25-5351-8850-ec421d42eae7": {
+   "x": 384,
+   "y": 256,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Office armchair:#B86E48:Up"
+   }
+  },
+  "7e06b58f-3044-5c47-be0b-6e38d196c16a": {
+   "x": 448,
+   "y": 152,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Office armchair:#B86E48:Down"
+   }
+  },
+  "be9db2ab-de37-5812-a1b2-49903c793645": {
+   "x": 448,
+   "y": 256,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Office armchair:#B86E48:Up"
+   }
+  },
+  "bb2202e5-88ba-58b2-99e6-8876df3a613d": {
+   "x": 256,
+   "y": 208,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Office armchair:#B86E48:Right"
+   }
+  },
+  "7b4adb40-9fbf-5b4e-81f0-a800ba556283": {
+   "x": 512,
+   "y": 208,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Office armchair:#B86E48:Left"
+   }
+  },
+  "c43f2952-784c-52e3-a0bf-62b5ff65da68": {
+   "x": 352,
+   "y": 216,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Documents:#C3BBCC:Down"
+   }
+  },
+  "a3f155c5-6991-5159-9e7a-6575cc23a52b": {
+   "x": 448,
+   "y": 220,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Coffee cup:#A0A0B5:Down"
+   }
+  },
+  "1259239f-4ed7-53da-b2b2-891019aa48d2": {
+   "x": 320,
+   "y": 30,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Receptionist Board:#D3D3D3:Down"
+   }
+  },
+  "17c16c74-0df1-5f19-8c96-19ccb69eeba1": {
+   "x": 384,
+   "y": 30,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Wall Pinboard Small:#C78C59:Down"
+   }
+  },
+  "9fade5e1-f78d-5e2f-8e69-2c87a8f6ce44": {
+   "x": 416,
+   "y": 26,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Whiteboard:#E85D4A:Down"
+   }
+  },
+  "0e268bce-3455-5d28-90bc-9ecb72eec4df": {
+   "x": 256,
+   "y": 30,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Wall Clock (Rectangular):#CAC3D5:Down"
+   }
+  },
+  "71827003-1ba6-5263-8934-0ced05c3d5e9": {
+   "x": 512,
+   "y": 30,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:TV:#67687D:Down"
+   }
+  },
+  "19a4b40d-220d-56fe-9e34-901b8d9383de": {
+   "x": 32,
+   "y": 32,
+   "properties": [],
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Cupboard 2x3:#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   }
+  },
+  "f2bfbe95-aa4d-579f-946b-99e859834c42": {
+   "x": 32,
+   "y": 128,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Armchair:#B88254:Down"
+   }
+  },
+  "f8e1829e-94de-5b68-b61a-7d1547b282dc": {
+   "x": 96,
+   "y": 112,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Standing Lamp:#E0D0B2:Down"
+   }
+  },
+  "63af4e0d-e100-5914-ab4d-1c7cbfe116d9": {
+   "x": 128,
+   "y": 128,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Armchair:#B88254:Down"
+   }
+  },
+  "8945dd96-4591-536d-a0c8-75e9c58bf3f4": {
+   "x": 128,
+   "y": 28,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Painting:#4A7778:Down"
+   }
+  },
+  "b01af1f1-960c-5a36-b349-4216e84ecb17": {
+   "x": 160,
+   "y": 28,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Painting:#92683F:Down"
+   }
+  },
+  "6b1bad95-27c6-5eba-beb0-6f3de974c3bc": {
+   "x": 192,
+   "y": 32,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Potted ficus:#568D61:Down"
+   }
+  },
+  "6f59994c-0459-5dff-859d-be22c9fe234b": {
+   "x": 32,
+   "y": 192,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Pachira Aquatica Potted Plant Big:#000000:Down"
+   }
+  },
+  "2c7f1e78-2c11-53b6-9800-8182d06aca83": {
+   "x": 32,
+   "y": 288,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Mod Chair:#F8F8F8:Right"
+   }
+  },
+  "4a9e9ee6-3b59-512b-b30f-7a9e86a5953f": {
+   "x": 96,
+   "y": 320,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Exterior",
+    "id": "LimeZu Modern Exterior:Chaise Lounge Side Table:#C78C59:Down"
+   }
+  },
+  "cda197dd-e01e-5e9b-9a6d-b5f5ceeefc33": {
+   "x": 128,
+   "y": 288,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Mod Chair:#F8F8F8:Left"
+   }
+  },
+  "a99fca03-9426-5e6b-807b-4157a91b449f": {
+   "x": 576,
+   "y": 32,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Strelitzia (big):#5D994C:Down"
+   }
+  },
+  "a54916a4-68ed-59bd-9a86-bfcb80893ccb": {
+   "x": 640,
+   "y": 83,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Kitchen Table:#E0B870:Down"
+   }
+  },
+  "b64456d1-c259-5989-b8e3-bd6d44aa95b2": {
+   "x": 640,
+   "y": 51,
+   "properties": [],
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Coffee machine:#82829E:Down",
+    "collectionName": "LimeZu Modern Interior"
+   }
+  },
+  "713e14f3-ac87-5c11-ab22-c8c2ffe2c647": {
+   "x": 712,
+   "y": 87,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Coffee cup:#A0A0B5:Down"
+   }
+  },
+  "68c2b0ac-4304-5068-b583-5e3352386eaf": {
+   "x": 704,
+   "y": 22,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:School Office Whiteboard:#d9a16a:Down"
+   }
+  },
+  "8ef86d3a-8aa2-5188-9131-476d57823166": {
+   "x": 768,
+   "y": 32,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Refrigerator (Closed):#D3D3D3:Down"
+   }
+  },
+  "4a717b90-4633-5fc3-ab27-8390dd095a97": {
+   "x": 800,
+   "y": 32,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Office",
+    "id": "LimeZu Modern Office:Potted ficus:#568D61:Down"
+   }
+  },
+  "f1d4e1f9-3730-5519-b1c3-38fcdc4c696c": {
+   "x": 608,
+   "y": 160,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Couch Medium:#EBE4F2:Right"
+   }
+  },
+  "72c0ab07-76c3-5b02-ba41-ed8719ab022f": {
+   "x": 672,
+   "y": 192,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Bedroom Carpet 2x2:#C78C59:Down"
+   }
+  },
+  "c07e9f86-72d5-5dc0-9090-04d0802b5d76": {
+   "x": 672,
+   "y": 192,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Lobby Coffee Table:#CCA085:Down"
+   }
+  },
+  "f79195a6-e4f8-5cdd-8223-9ad23c92e1fe": {
+   "x": 736,
+   "y": 160,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Couch Medium:#D3A672:Left"
+   }
+  },
+  "288e71e2-4453-505a-9306-2093e97750b9": {
+   "x": 800,
+   "y": 144,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Standing Lamp:#E0D0B2:Down"
+   }
+  },
+  "63559038-a95e-5fd3-b861-4e6eba80a879": {
+   "x": 640,
+   "y": 288,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Mod Chair:#F8F8F8:Right"
+   }
+  },
+  "0c9acecf-132b-5544-94d0-6aceb17f8127": {
+   "x": 704,
+   "y": 320,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Exterior",
+    "id": "LimeZu Modern Exterior:Chaise Lounge Side Table:#C78C59:Down"
+   }
+  },
+  "d1c7bad6-f7c8-587e-93fa-0f4440716877": {
+   "x": 736,
+   "y": 288,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Mod Chair:#F8F8F8:Left"
+   }
+  },
+  "55c624ef-1594-5362-bcf8-9ed8c8fbe168": {
+   "x": 384,
+   "y": 384,
+   "properties": [],
+   "prefabRef": {
+    "collectionName": "LimeZu Modern Interior",
+    "id": "LimeZu Modern Interior:Bedroom Carpet 2x1:#C78C59:Down"
+   }
+  },
+  "1922820a-d083-4c3d-ae77-319ca64b7807": {
+   "x": 480,
+   "y": 64,
+   "properties": [],
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   }
+  }
+ },
+ "areas": [
+  {
+   "id": "3a075daf-2fe3-5397-8a46-e59f676422ba",
+   "name": "meet-table",
+   "x": 224,
+   "y": 128,
+   "width": 352,
+   "height": 224,
+   "visible": true,
+   "properties": [
+    {
+     "type": "livekitRoomProperty",
+     "roomName": "kc-team-room-table",
+     "livekitRoomConfig": {
+      "startWithAudioMuted": true,
+      "startWithVideoMuted": false
+     },
+     "id": "7126c7bc-0b9d-5a2f-99d0-f60c1b927e70"
+    },
+    {
+     "type": "highlight",
+     "id": "a34cef5f-2ca4-575f-989b-3d501e57645a"
+    }
+   ]
+  },
+  {
+   "id": "3ee2945d-3169-50cd-9c59-10c152bfc0d4",
+   "name": "board-table",
+   "x": 320,
+   "y": 96,
+   "width": 160,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "openWebsite",
+     "link": "https://example.org/configure-board",
+     "newTab": false,
+     "closable": true,
+     "trigger": "onaction",
+     "triggerMessage": "Press SPACE to open the team board (notes)",
+     "id": "7eed50f3-6732-56c3-b72a-69d40d858bcf"
+    }
+   ]
+  },
+  {
+   "id": "c366cae4-b536-584c-8e71-c7debfd3cde5",
+   "name": "fallback-table",
+   "x": 512,
+   "y": 96,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "areaDescriptionProperties",
+     "searchable": false,
+     "description": "Plain video link for the team table: https://example.org/configure-video-link",
+     "id": "18789f67-c6b6-5d77-b4f0-6a7ab2e0a0db"
+    }
+   ]
+  },
+  {
+   "id": "aa78e1cf-05be-56e6-967d-65a20ec31669",
+   "name": "arrival",
+   "x": 352,
+   "y": 352,
+   "width": 128,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "start",
+     "isDefault": true,
+     "id": "98ff7732-1a49-5422-aa40-f00dd538e509"
+    }
+   ]
+  },
+  {
+   "id": "8b194008-08ce-5686-be2e-96469b9e5218",
+   "name": "door-sign",
+   "x": 352,
+   "y": 352,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "tooltipPropertyData",
+     "content": "Team room · チームルーム",
+     "duration": 4,
+     "id": "87613263-f99c-5fdf-bcf4-a3943d17a852"
+    }
+   ]
+  },
+  {
+   "id": "c4b23fb4-e138-57ce-9292-d17fefd7f6fc",
+   "name": "exit-lobby",
+   "x": 384,
+   "y": 416,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "exit",
+     "url": "../lobby/lobby.wam",
+     "areaName": "from-team-room",
+     "id": "249efbda-76c3-51b8-a6b1-86d912938d36"
+    }
+   ]
+  },
+  {
+   "id": "1f16d06d-d2d4-5407-bb48-659ca5d192d1",
+   "name": "cafe",
+   "x": 576,
+   "y": 96,
+   "width": 256,
+   "height": 192,
+   "visible": true,
+   "properties": []
+  },
+  {
+   "id": "52f56886-4e02-59df-a1f2-157e9e652972",
+   "name": "quiet",
+   "x": 32,
+   "y": 96,
+   "width": 192,
+   "height": 128,
+   "visible": true,
+   "properties": [
+    {
+     "type": "silent",
+     "id": "901cbd35-7e0a-59e4-9a89-c039dda0dc9c"
+    }
+   ]
+  },
+  {
+   "id": "d71edb9a-8b25-4a33-b3dc-ed93f5c6136c",
+   "name": "stamp-team",
+   "x": 352,
+   "y": 352,
+   "width": 128,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "id": "ebf83908-5ea0-407f-a189-8423db058828",
+     "type": "areaDescriptionProperties",
+     "description": "Team room || チームルーム",
+     "searchable": false
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ],
+ "metadata": {
+  "name": "Team room",
+  "description": "Kanji Commons team room",
+  "copyright": "CC-BY-SA 3.0 (map); LimeZu assets: WorkAdventure specific resources license",
+  "thumbnail": ""
+ },
+ "settings": {
+  "megaphone": {
+   "enabled": true,
+   "title": "megaphoneMySpace",
+   "scope": "ROOM",
+   "rights": []
+  }
+ }
+}

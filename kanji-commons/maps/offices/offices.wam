@@ -1,0 +1,309 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./offices.tmj",
+ "metadata": {
+  "name": "Offices",
+  "description": "Kanji Commons offices: a hallway with a door per informant office.",
+  "copyright": "Map: Kanji Commons. Tiles and entities: LimeZu (Modern Interiors/Office), WorkAdventure resources license, see LICENSE.assets."
+ },
+ "entities": {
+  "7b022b1a-534b-5fa4-9423-04dbb016f2c5": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bedroom Carpet 2x1:#C78C59:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 128,
+   "y": 64,
+   "properties": []
+  },
+  "5b7a313a-0486-5092-a325-f30d24bd686c": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bedroom Carpet 2x1:#C78C59:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 320,
+   "y": 64,
+   "properties": []
+  },
+  "9039398c-6cd2-5654-95e5-de714adb7a1b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bedroom Carpet 2x1:#C78C59:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 192,
+   "properties": []
+  },
+  "36df8689-ef9a-576f-874c-ceb69cfde0ab": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Museum Bench:#A85F46:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 64,
+   "properties": []
+  },
+  "4201e60e-7903-547a-a6b1-9ba46e5ffbbc": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Painting:#4A7778:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 0,
+   "properties": []
+  },
+  "a21f00da-7de2-5721-978c-e1ba7a99aa4b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Painting:#92683F:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 256,
+   "y": 0,
+   "properties": []
+  },
+  "63b20ff7-c5b7-563e-acfd-54324710c505": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Potted ficus:#568D61:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 32,
+   "y": 20,
+   "properties": []
+  },
+  "76bed0aa-566d-5ba6-8993-313d0ccc2f8a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Potted ficus:#568D61:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 448,
+   "y": 20,
+   "properties": []
+  },
+  "7de04aa1-873c-577d-933e-870b1f8ecd02": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bonsai Potted Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 416,
+   "y": 35,
+   "properties": []
+  },
+  "f2d769cb-657e-4bc2-96d8-5307e0a20e5b": {
+   "prefabRef": {
+    "id": "KC Japanese:Noren Doorway:#416095:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 320,
+   "y": 0,
+   "properties": []
+  },
+  "383ae409-ff3f-4915-8807-f44754aeb8f2": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#99612A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 384,
+   "y": 32,
+   "properties": []
+  },
+  "ff2eb524-b192-4e41-94d4-92a80bc188a7": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#A9713A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 96,
+   "y": 32,
+   "properties": []
+  }
+ },
+ "areas": [
+  {
+   "id": "72e385f7-8b51-51e8-b0b4-e1284c931e8e",
+   "x": 224,
+   "y": 160,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "arrival",
+   "properties": [
+    {
+     "id": "4ba9fa41-5a11-41e1-a832-2096b2f45c94",
+     "type": "start",
+     "isDefault": true
+    }
+   ]
+  },
+  {
+   "id": "723bbc42-27a4-54e0-82c6-ac95c1716cd1",
+   "x": 224,
+   "y": 224,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "exit-lobby",
+   "properties": [
+    {
+     "id": "945c7341-b897-4fb3-bad8-f2185d537758",
+     "type": "exit",
+     "url": "../lobby/lobby.wam",
+     "areaName": "from-offices"
+    }
+   ]
+  },
+  {
+   "id": "270de6af-9ae1-5494-8ff0-c26101102dfc",
+   "x": 128,
+   "y": 0,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "exit-office-studio",
+   "properties": [
+    {
+     "id": "50c8f866-6531-40d3-a05e-fb20adda6a55",
+     "type": "exit",
+     "url": "../office-studio/office-studio.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "0e94b0dd-b403-5b6e-8000-92aa6cddd9d5",
+   "x": 320,
+   "y": 0,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "exit-office-jp",
+   "properties": [
+    {
+     "id": "38437ea3-49c3-4098-8d75-b2a62a4de168",
+     "type": "exit",
+     "url": "../office-jp/office-jp.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "0637dfe6-bf22-55ad-9a2f-9fd102be8267",
+   "x": 128,
+   "y": 64,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "from-office-studio",
+   "properties": [
+    {
+     "id": "2df83588-dc14-47e4-817b-21139b9f63cc",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "1fdcd212-48fe-5143-8425-49a7d3ccc935",
+   "x": 320,
+   "y": 64,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "from-office-jp",
+   "properties": [
+    {
+     "id": "42e7885e-b8bd-4b75-8e87-4f265051a180",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "7b1011b8-4ffc-5847-b14e-d87efd776711",
+   "x": 192,
+   "y": 128,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "name": "door-sign",
+   "properties": [
+    {
+     "id": "421a4ded-b9fe-49bc-980f-08b80a68d5ba",
+     "type": "tooltipPropertyData",
+     "content": "Offices · オフィス",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "8450d645-48ef-5302-8ef3-91c00a7b432f",
+   "x": 96,
+   "y": 64,
+   "width": 128,
+   "height": 32,
+   "visible": true,
+   "name": "sign-office-studio",
+   "properties": [
+    {
+     "id": "ee8a61aa-3f65-46f9-834c-5486a18aa817",
+     "type": "tooltipPropertyData",
+     "content": "Office A · オフィス A",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "9bae9225-e951-5430-9e59-903ad6af646f",
+   "x": 288,
+   "y": 64,
+   "width": 128,
+   "height": 32,
+   "visible": true,
+   "name": "sign-office-jp",
+   "properties": [
+    {
+     "id": "e9536e88-3527-4d64-9162-4d20a1f71b07",
+     "type": "tooltipPropertyData",
+     "content": "Office B · オフィス B",
+     "duration": 4
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ]
+}

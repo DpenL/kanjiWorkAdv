@@ -1,0 +1,16 @@
+# The ship list: rooms that are uploaded to the kanji-commons world, one id per line.
+# Add the word "live" after a room once it has been uploaded. From then on the build leaves
+# its .wam out, so links, texts and furniture changed in the browser editor are kept.
+#
+# room-id      status
+lobby
+team-room
+washitsu
+practice
+common-studio
+common-jp
+offices
+office-studio
+office-jp
+seminar
+gallery

@@ -1,0 +1,655 @@
+{
+ "collectionName": "KC Japanese",
+ "tags": [
+  "Japanese",
+  "KC Japanese"
+ ],
+ "collection": [
+  {
+   "id": "KC Japanese:Shoji Wall:#F8F8F8:Down",
+   "name": "Shoji Wall",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Shoji"
+   ],
+   "imagePath": "shoji_wall.png",
+   "direction": "Down",
+   "color": "#F8F8F8",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Shoji Wall:#D0BE9C:Down",
+   "name": "Shoji Wall",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Shoji"
+   ],
+   "imagePath": "shoji_wall_koshi.png",
+   "direction": "Down",
+   "color": "#D0BE9C",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Fusuma Wall:#EEE1C9:Down",
+   "name": "Fusuma Wall",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Fusuma"
+   ],
+   "imagePath": "fusuma_wall.png",
+   "direction": "Down",
+   "color": "#EEE1C9",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Fusuma Wall:#B8ADA2:Down",
+   "name": "Fusuma Wall",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Fusuma"
+   ],
+   "imagePath": "fusuma_wall_painted.png",
+   "direction": "Down",
+   "color": "#B8ADA2",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Noren Doorway:#416095:Down",
+   "name": "Noren Doorway",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Door"
+   ],
+   "imagePath": "noren_doorway.png",
+   "direction": "Down",
+   "color": "#416095",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Noren Doorway:#9B6151:Down",
+   "name": "Noren Doorway",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Door"
+   ],
+   "imagePath": "noren_doorway_kakishibu.png",
+   "direction": "Down",
+   "color": "#9B6151",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Tokonoma Alcove:#E0DDD0:Down",
+   "name": "Tokonoma Alcove",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Decoration"
+   ],
+   "imagePath": "tokonoma.png",
+   "direction": "Down",
+   "color": "#E0DDD0",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Enso Scroll:#566279:Down",
+   "name": "Enso Scroll",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Decoration"
+   ],
+   "imagePath": "kakejiku_enso.png",
+   "direction": "Down",
+   "color": "#566279",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Kanban Sign:#D9A16A:Down",
+   "name": "Kanban Sign",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Sign"
+   ],
+   "imagePath": "kanban_h.png",
+   "direction": "Down",
+   "color": "#D9A16A",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Hashira Post:#D0BE9C:Down",
+   "name": "Hashira Post",
+   "tags": [
+    "Japanese",
+    "Wall"
+   ],
+   "imagePath": "hashira_end.png",
+   "direction": "Down",
+   "color": "#D0BE9C",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Standing Kanban:#D9A16A:Down",
+   "name": "Standing Kanban",
+   "tags": [
+    "Japanese",
+    "Sign"
+   ],
+   "imagePath": "standing_kanban.png",
+   "direction": "Down",
+   "color": "#D9A16A",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+   "name": "Standing Kanban",
+   "tags": [
+    "Japanese",
+    "Sign"
+   ],
+   "imagePath": "standing_kanban_video.png",
+   "direction": "Down",
+   "color": "#3A3A50",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Sakura Ikebana:#EEA5B8:Down",
+   "name": "Sakura Ikebana",
+   "tags": [
+    "Japanese",
+    "Decoration",
+    "Plant"
+   ],
+   "imagePath": "ikebana_sakura.png",
+   "direction": "Down",
+   "color": "#EEA5B8",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Andon Lamp:#FFE57B:Down",
+   "name": "Andon Lamp",
+   "tags": [
+    "Japanese",
+    "Lighting"
+   ],
+   "imagePath": "andon.png",
+   "direction": "Down",
+   "color": "#FFE57B",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
+   "name": "Paper Floor Lamp",
+   "tags": [
+    "Japanese",
+    "Lighting"
+   ],
+   "imagePath": "akari_lamp.png",
+   "direction": "Down",
+   "color": "#FFF59A",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Chochin Lantern:#E63F38:Down",
+   "name": "Chochin Lantern",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Lighting"
+   ],
+   "imagePath": "chochin_red.png",
+   "direction": "Down",
+   "color": "#E63F38",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Chochin Lantern:#F2EFE4:Down",
+   "name": "Chochin Lantern",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Lighting"
+   ],
+   "imagePath": "chochin_white.png",
+   "direction": "Down",
+   "color": "#F2EFE4",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Stone Lantern:#C3BAAF:Down",
+   "name": "Stone Lantern",
+   "tags": [
+    "Japanese",
+    "Outdoor",
+    "Lighting"
+   ],
+   "imagePath": "toro_lantern.png",
+   "direction": "Down",
+   "color": "#C3BAAF",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Stone Lantern:#A29087:Down",
+   "name": "Stone Lantern",
+   "tags": [
+    "Japanese",
+    "Outdoor",
+    "Lighting"
+   ],
+   "imagePath": "toro_lantern_unlit.png",
+   "direction": "Down",
+   "color": "#A29087",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Bamboo Planter:#74B453:Down",
+   "name": "Bamboo Planter",
+   "tags": [
+    "Japanese",
+    "Plant"
+   ],
+   "imagePath": "bamboo_planter.png",
+   "direction": "Down",
+   "color": "#74B453",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Bamboo Fence:#C8C27E:Down",
+   "name": "Bamboo Fence",
+   "tags": [
+    "Japanese",
+    "Outdoor",
+    "Fence"
+   ],
+   "imagePath": "bamboo_fence.png",
+   "direction": "Down",
+   "color": "#C8C27E",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Tsukubai Basin:#6FA0BC:Down",
+   "name": "Tsukubai Basin",
+   "tags": [
+    "Japanese",
+    "Outdoor",
+    "Water"
+   ],
+   "imagePath": "tsukubai.png",
+   "direction": "Down",
+   "color": "#6FA0BC",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Zataku Long Table:#676980:Down",
+   "name": "Zataku Long Table",
+   "tags": [
+    "Japanese",
+    "Table"
+   ],
+   "imagePath": "zataku_charcoal.png",
+   "direction": "Down",
+   "color": "#676980",
+   "depthOffset": -64,
+   "collisionGrid": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Zataku Long Table:#B06D4A:Down",
+   "name": "Zataku Long Table",
+   "tags": [
+    "Japanese",
+    "Table"
+   ],
+   "imagePath": "zataku_warm.png",
+   "direction": "Down",
+   "color": "#B06D4A",
+   "depthOffset": -64,
+   "collisionGrid": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Torii Gate:#E63F38:Down",
+   "name": "Torii Gate",
+   "tags": [
+    "Japanese",
+    "Outdoor"
+   ],
+   "imagePath": "torii.png",
+   "direction": "Down",
+   "color": "#E63F38",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Getabako Shoe Cabinet:#E0D0B2:Down",
+   "name": "Getabako Shoe Cabinet",
+   "tags": [
+    "Japanese",
+    "Storage"
+   ],
+   "imagePath": "getabako.png",
+   "direction": "Down",
+   "color": "#E0D0B2",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Sakura Tree:#EEA5B8:Down",
+   "name": "Sakura Tree",
+   "tags": [
+    "Japanese",
+    "Outdoor",
+    "Tree"
+   ],
+   "imagePath": "sakura_tree.png",
+   "direction": "Down",
+   "color": "#EEA5B8",
+   "depthOffset": -32,
+   "collisionGrid": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Momiji Tree:#E63F38:Down",
+   "name": "Momiji Tree",
+   "tags": [
+    "Japanese",
+    "Outdoor",
+    "Tree"
+   ],
+   "imagePath": "momiji_tree.png",
+   "direction": "Down",
+   "color": "#E63F38",
+   "depthOffset": -32,
+   "collisionGrid": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Tatami Mat:#D0BE9C:Down",
+   "name": "Tatami Mat",
+   "tags": [
+    "Japanese",
+    "Floor",
+    "Carpet"
+   ],
+   "imagePath": "tatami_h_aged.png",
+   "direction": "Down",
+   "color": "#D0BE9C",
+   "depthOffset": -32
+  },
+  {
+   "id": "KC Japanese:Tatami Mat:#D0BE9C:Left",
+   "name": "Tatami Mat",
+   "tags": [
+    "Japanese",
+    "Floor",
+    "Carpet"
+   ],
+   "imagePath": "tatami_v_aged.png",
+   "direction": "Left",
+   "color": "#D0BE9C",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Tatami Mat:#C8C27E:Down",
+   "name": "Tatami Mat",
+   "tags": [
+    "Japanese",
+    "Floor",
+    "Carpet"
+   ],
+   "imagePath": "tatami_h_fresh.png",
+   "direction": "Down",
+   "color": "#C8C27E",
+   "depthOffset": -32
+  },
+  {
+   "id": "KC Japanese:Tatami Mat:#C8C27E:Left",
+   "name": "Tatami Mat",
+   "tags": [
+    "Japanese",
+    "Floor",
+    "Carpet"
+   ],
+   "imagePath": "tatami_v_fresh.png",
+   "direction": "Left",
+   "color": "#C8C27E",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Kanban Sign:#3A3A50:Down",
+   "name": "Kanban Sign",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Sign"
+   ],
+   "imagePath": "kanban_h_kanji.png",
+   "direction": "Down",
+   "color": "#3A3A50",
+   "depthOffset": -64
+  }
+ ]
+}

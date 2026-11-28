@@ -1,0 +1,928 @@
+{
+ "compressionlevel": -1,
+ "height": 11,
+ "width": 14,
+ "infinite": false,
+ "orientation": "orthogonal",
+ "renderorder": "right-down",
+ "tiledversion": "1.10.2",
+ "tileheight": 32,
+ "tilewidth": 32,
+ "type": "map",
+ "version": "1.10",
+ "nextlayerid": 6,
+ "nextobjectid": 1,
+ "backgroundcolor": "#1e1e2e",
+ "properties": [
+  {
+   "name": "mapName",
+   "type": "string",
+   "value": "Japanese modern specimen"
+  },
+  {
+   "name": "mapDescription",
+   "type": "string",
+   "value": "Style specimen: washitsu meeting room (tatami, tokonoma, shoji, noren) in LimeZu 32px style."
+  },
+  {
+   "name": "mapCopyright",
+   "type": "string",
+   "value": "Map: CC-BY-SA 3.0. Tiles: LimeZu (WA resources licence) + kc-jp (see docs/ART-JP.md)."
+  }
+ ],
+ "tilesets": [
+  {
+   "firstgid": 1,
+   "name": "walls_floor_tileset",
+   "image": "../../tilesets/limezu/walls_floor_tileset.png",
+   "imagewidth": 1280,
+   "imageheight": 1856,
+   "columns": 40,
+   "tilecount": 2320,
+   "tilewidth": 32,
+   "tileheight": 32,
+   "margin": 0,
+   "spacing": 0,
+   "properties": [
+    {
+     "name": "tilesetCopyright",
+     "type": "string",
+     "value": "LimeZu (limezu.itch.io) - WorkAdventure specific resources license"
+    }
+   ]
+  },
+  {
+   "firstgid": 2321,
+   "name": "special_zones",
+   "image": "../../tilesets/limezu/special_zones.png",
+   "imagewidth": 192,
+   "imageheight": 64,
+   "columns": 6,
+   "tilecount": 12,
+   "tilewidth": 32,
+   "tileheight": 32,
+   "margin": 0,
+   "spacing": 0,
+   "tiles": [
+    {
+     "id": 0,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "columns": 16,
+   "image": "../../tilesets/kc-jp/kc-jp.png",
+   "imageheight": 352,
+   "imagewidth": 512,
+   "margin": 0,
+   "name": "kc-jp",
+   "spacing": 0,
+   "tilecount": 176,
+   "tileheight": 32,
+   "tilewidth": 32,
+   "properties": [
+    {
+     "name": "tilesetCopyright",
+     "type": "string",
+     "value": "Original pixel art made for Kanji Commons in the LimeZu 32px style (no third-party pixels). Licence: owner to choose (suggest CC-BY 4.0)."
+    }
+   ],
+   "tiles": [
+    {
+     "id": 53,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 54,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 55,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 56,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 57,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 58,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 59,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 60,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 77,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 78,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 84,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 96,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 99,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 132,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 133,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 162,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 163,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 164,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 165,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 171,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 172,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 173,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 174,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    }
+   ],
+   "firstgid": 2333
+  },
+  {
+   "columns": 16,
+   "image": "../../tilesets/kc-jp/kc-jp-derived.png",
+   "imageheight": 192,
+   "imagewidth": 512,
+   "margin": 0,
+   "name": "kc-jp-derived",
+   "spacing": 0,
+   "tilecount": 96,
+   "tileheight": 32,
+   "tilewidth": 32,
+   "properties": [
+    {
+     "name": "tilesetCopyright",
+     "type": "string",
+     "value": "Recoloured/composited LimeZu pixels (WorkAdventure resources). WorkAdventure specific resources license: use only inside WorkAdventure maps."
+    }
+   ],
+   "tiles": [
+    {
+     "id": 82,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 83,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 84,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 88,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 89,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    },
+    {
+     "id": 90,
+     "properties": [
+      {
+       "name": "collides",
+       "type": "bool",
+       "value": true
+      }
+     ]
+    }
+   ],
+   "firstgid": 2509
+  }
+ ],
+ "layers": [
+  {
+   "id": 1,
+   "name": "collisions",
+   "type": "tilelayer",
+   "width": 14,
+   "height": 11,
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "data": [
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    0,
+    0,
+    2321,
+    2321,
+    2321,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2321,
+    2321,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2321,
+    2321,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2321,
+    2321,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2321,
+    2321,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2321,
+    2321,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2321,
+    2321,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    0,
+    0,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321,
+    2321
+   ]
+  },
+  {
+   "id": 2,
+   "name": "floor",
+   "type": "tilelayer",
+   "width": 14,
+   "height": 11,
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "data": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2343,
+    2338,
+    2339,
+    2337,
+    2338,
+    2337,
+    2338,
+    2339,
+    1362,
+    1362,
+    1362,
+    1362,
+    0,
+    0,
+    2341,
+    2335,
+    2336,
+    2335,
+    2333,
+    2334,
+    2335,
+    2336,
+    1402,
+    1402,
+    1402,
+    1402,
+    0,
+    0,
+    2342,
+    2336,
+    2335,
+    2336,
+    2333,
+    2334,
+    2336,
+    2335,
+    1402,
+    1402,
+    1402,
+    1402,
+    0,
+    0,
+    2340,
+    2334,
+    2336,
+    2333,
+    2334,
+    2333,
+    2334,
+    2336,
+    1402,
+    1402,
+    1402,
+    1402,
+    0,
+    0,
+    1401,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    0,
+    0,
+    1401,
+    1402,
+    1402,
+    1402,
+    1402,
+    2510,
+    2511,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    0,
+    0,
+    1401,
+    1402,
+    1402,
+    1402,
+    1402,
+    2512,
+    2513,
+    1402,
+    1402,
+    1402,
+    1402,
+    1402,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1962,
+    1962,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  },
+  {
+   "id": 3,
+   "name": "walls",
+   "type": "tilelayer",
+   "width": 14,
+   "height": 11,
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true,
+   "data": [
+    2358,
+    2357,
+    2357,
+    2357,
+    2357,
+    2357,
+    2357,
+    2357,
+    2357,
+    2357,
+    2357,
+    2357,
+    2357,
+    2359,
+    2360,
+    517,
+    517,
+    517,
+    517,
+    517,
+    517,
+    517,
+    517,
+    517,
+    517,
+    517,
+    517,
+    2361,
+    2362,
+    557,
+    557,
+    557,
+    557,
+    557,
+    557,
+    557,
+    557,
+    557,
+    557,
+    557,
+    557,
+    2362,
+    2362,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2362,
+    2362,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2362,
+    2362,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2362,
+    2362,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2362,
+    2362,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2362,
+    2362,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2362,
+    2362,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    2362,
+    2363,
+    2365,
+    2365,
+    2365,
+    2365,
+    2366,
+    0,
+    0,
+    2367,
+    2365,
+    2365,
+    2365,
+    2365,
+    2364
+   ]
+  },
+  {
+   "id": 4,
+   "name": "floorLayer",
+   "type": "objectgroup",
+   "draworder": "topdown",
+   "objects": [],
+   "x": 0,
+   "y": 0,
+   "opacity": 1,
+   "visible": true
+  }
+ ]
+}

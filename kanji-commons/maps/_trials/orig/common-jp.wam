@@ -1,0 +1,627 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./common-jp.tmj",
+ "entities": {
+  "fff0056b-a8f5-5ab2-90be-f102a6821324": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Kitchen Table:#E0B870:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 64,
+   "properties": []
+  },
+  "27da2058-17b0-54ef-8a45-3793bb95f7ed": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wood Container Small Full:#BDA766:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 40,
+   "y": 52,
+   "properties": []
+  },
+  "5b9bd05e-04d5-5343-bfea-7f986565349c": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wood Container Small Full:#DAA463:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 68,
+   "y": 52,
+   "properties": []
+  },
+  "ea229cc4-3291-50ed-a820-5ee994225036": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Vase:#D4CEC2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 120,
+   "y": 56,
+   "properties": []
+  },
+  "59c67fb9-bc85-52ec-8894-dcfefe024ddd": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Tea Table:#B06D4A:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 62,
+   "y": 150,
+   "properties": []
+  },
+  "3a419aba-8080-5306-ac00-76386419109f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Sitting Cushion:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 40,
+   "y": 170,
+   "properties": []
+  },
+  "059735e2-ac6c-5529-b413-1fbceb201af4": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Sitting Cushion:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 120,
+   "y": 170,
+   "properties": []
+  },
+  "3a454a51-2204-5bc9-a0a7-f27987619581": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Sitting Cushion:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 80,
+   "y": 130,
+   "properties": []
+  },
+  "c3f4bf7a-d994-5675-8fd7-c220c5e303a4": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Sitting Cushion:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 80,
+   "y": 204,
+   "properties": []
+  },
+  "572ce944-5005-5052-bdbd-ebb9bd8f94cc": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Cupboard 2x3:#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 256,
+   "y": 24,
+   "properties": []
+  },
+  "26343c22-1900-59d8-bab1-50b667a3f57a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Cupboard 2x3:#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 384,
+   "y": 24,
+   "properties": []
+  },
+  "b293b997-f1aa-58e1-af63-29223a923d16": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Hanging Scroll:#CCB492:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 328,
+   "y": 31,
+   "properties": []
+  },
+  "88979d9d-2f96-559d-8432-31b88a644de6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Vase:#B8ADA2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 50,
+   "properties": []
+  },
+  "d5d5fd4f-ba39-5371-9913-9cebd8af1227": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Chalkboard:#414156:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 26,
+   "properties": []
+  },
+  "9b59ded9-d915-540b-b5c3-0c1bddb849e7": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#AF6349:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 519,
+   "y": 165,
+   "properties": []
+  },
+  "ce0a7451-0cbb-51ce-be96-263b086db1a9": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#AF6349:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 565,
+   "y": 165,
+   "properties": []
+  },
+  "6aa7da62-a5f4-51fd-a82f-6308e5702293": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 122,
+   "properties": []
+  },
+  "24281161-8a99-57fe-ae42-6e7bd5a6b2f2": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 576,
+   "y": 122,
+   "properties": []
+  },
+  "b11b54c4-b9bc-5e63-b602-fc5fb8dda489": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 188,
+   "properties": []
+  },
+  "168e532d-b55e-5eda-a681-a737b871f047": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 576,
+   "y": 188,
+   "properties": []
+  },
+  "414b9724-f976-5c90-89d1-95f04086ac7d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 505,
+   "y": 151,
+   "properties": []
+  },
+  "a8a7e6ce-58b0-5825-abe5-2d54de9b4d27": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 615,
+   "y": 168,
+   "properties": []
+  },
+  "d6930495-3644-5906-961c-e75ca8d49cb7": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 704,
+   "y": 128,
+   "properties": []
+  },
+  "301fd8d9-8d3d-583a-888d-d3b1f2403006": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 704,
+   "y": 40,
+   "properties": []
+  },
+  "dbdcbc6a-0798-5b93-aaf9-fad9ad9cda8a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Kotatsu Table:#B2977E:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 256,
+   "y": 273,
+   "properties": []
+  },
+  "a5f8589f-fe3c-5478-a271-73a56d248715": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 272,
+   "y": 228,
+   "properties": []
+  },
+  "229efe36-7e5b-53b0-9b5c-fe7be517ae2e": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 272,
+   "y": 310,
+   "properties": []
+  },
+  "5646b975-c177-5c64-992d-512bfc343a91": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 227,
+   "y": 263,
+   "properties": []
+  },
+  "5d057a12-c47e-5ee9-b0f0-5fd230a8ed6f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 317,
+   "y": 280,
+   "properties": []
+  },
+  "c9e2857a-64b7-5e12-9e47-edd4e1a43ee7": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Standing Lamp:#E0D0B2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 192,
+   "y": 236,
+   "properties": []
+  },
+  "78b63434-e2d1-504e-a018-63413f8d59b7": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bonsai Potted Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 240,
+   "properties": []
+  },
+  "3a69bbc0-8133-5412-9186-cb9dc2db4679": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Standing Lamp:#E0D0B2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 284,
+   "properties": []
+  },
+  "eda245b2-fbe0-569f-9c96-126ed9f45920": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 64,
+   "y": 290,
+   "properties": []
+  },
+  "c03f7ff6-d2c9-561f-b910-3cd8ba2d879f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Small Drawer:#916662:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 112,
+   "y": 300,
+   "properties": []
+  },
+  "6b89956e-8b88-5fbe-a0ba-28b434b42d16": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Flower Vase:#764BC0:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 112,
+   "y": 284,
+   "properties": []
+  },
+  "59154ad9-07bf-5b2b-bf2d-52fb42eace26": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 368,
+   "properties": []
+  },
+  "44acf996-b21e-5ee0-997d-0a32a75e88c5": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Stand Full:#4280DD:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 416,
+   "y": 360,
+   "properties": []
+  },
+  "cbf2ccc9-243b-5197-b72e-05739efb253c": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#538261:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 320,
+   "y": 400,
+   "properties": []
+  },
+  "807ebfa7-f587-5749-98c0-f006cd5badcb": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Slipper:#AB9078:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 448,
+   "y": 452,
+   "properties": []
+  },
+  "21895d36-2ced-5dde-9cae-2b24c18fd2d4": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#676980:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 336,
+   "properties": []
+  },
+  "c5dda8ef-5be6-5c31-bfc8-133879306e8e": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 560,
+   "y": 292,
+   "properties": []
+  },
+  "cda4260d-1c27-5294-9566-72774f322e45": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 560,
+   "y": 370,
+   "properties": []
+  },
+  "32f5836f-6218-5519-826a-026b88628fc2": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 517,
+   "y": 325,
+   "properties": []
+  },
+  "81d1bab3-6614-5a75-99c1-e49e9caa6fc3": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 603,
+   "y": 342,
+   "properties": []
+  },
+  "0c4f941d-20b7-5f19-8c8f-9ee6b120467d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bonsai Potted Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 672,
+   "y": 372,
+   "properties": []
+  }
+ },
+ "areas": [
+  {
+   "id": "7e490c53-1b81-549a-ad85-33c28eb2f448",
+   "name": "arrival",
+   "x": 352,
+   "y": 416,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "start",
+     "isDefault": true,
+     "id": "d24d131e-3d05-5a4d-b2b3-3800c72d543f"
+    }
+   ]
+  },
+  {
+   "id": "f24ed870-800e-5e2a-85ca-8689a29ba5c8",
+   "name": "exit-lobby",
+   "x": 352,
+   "y": 480,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "exit",
+     "url": "../lobby/lobby.wam",
+     "areaName": "from-common-jp",
+     "id": "6a8b710b-16d6-5b3b-b799-26c41723093a"
+    }
+   ]
+  },
+  {
+   "id": "82f1a440-657b-5141-ac9f-256baf9d6db0",
+   "name": "door-sign",
+   "x": 320,
+   "y": 416,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "tooltipPropertyData",
+     "content": "Common room · 談話室",
+     "duration": 4,
+     "id": "ac2605d0-fcb9-526a-a2dd-3ecc596e3a0d"
+    }
+   ]
+  },
+  {
+   "id": "f5009baa-9b9e-5ac8-8ebe-f95a8ab9045b",
+   "name": "cafe",
+   "x": 32,
+   "y": 96,
+   "width": 224,
+   "height": 160,
+   "visible": true,
+   "properties": []
+  },
+  {
+   "id": "44238119-3dfb-5639-8bd3-2d65e3902b84",
+   "name": "info-shelf-1",
+   "x": 256,
+   "y": 96,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "areaDescriptionProperties",
+     "description": "This shelf is yours: add links to your school's materials in the map editor. || この棚はあなたの学校の棚です。マップエディターで、学校の資料へのリンクを追加してください。",
+     "searchable": false,
+     "id": "c03a391c-4247-580f-ad39-8d4e3effc0fa"
+    }
+   ]
+  },
+  {
+   "id": "64ffb8ac-067c-57a3-90d8-6e1a2f37138b",
+   "name": "info-shelf-2",
+   "x": 384,
+   "y": 96,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "areaDescriptionProperties",
+     "description": "This shelf is yours: add links to your school's materials in the map editor. || この棚はあなたの学校の棚です。マップエディターで、学校の資料へのリンクを追加してください。",
+     "searchable": false,
+     "id": "64f99b84-7987-54db-9f86-4ad395f577c7"
+    }
+   ]
+  },
+  {
+   "id": "2b700d1a-16f5-5052-8e3f-af5774248661",
+   "name": "board-table",
+   "x": 544,
+   "y": 96,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "openWebsite",
+     "link": "https://example.org/configure-board",
+     "trigger": "onaction",
+     "newTab": false,
+     "closable": true,
+     "id": "e1b15d5f-182b-5ae1-9fdb-128cb7c7e0ac"
+    }
+   ]
+  },
+  {
+   "id": "29f53ecd-3931-52b2-8fa2-ea91429d0475",
+   "name": "meet-table",
+   "x": 448,
+   "y": 96,
+   "width": 224,
+   "height": 192,
+   "visible": true,
+   "properties": [
+    {
+     "type": "livekitRoomProperty",
+     "roomName": "kc-common-jp-table",
+     "livekitRoomConfig": {
+      "startWithAudioMuted": true,
+      "startWithVideoMuted": false
+     },
+     "id": "60dcc4ec-fb59-55ae-afb9-72c1efbfad38"
+    },
+    {
+     "type": "highlight",
+     "id": "4c3ea0e4-b70e-5ab2-8583-6f1312f2681f"
+    }
+   ]
+  },
+  {
+   "id": "6f4a4a86-7177-5c6d-aff3-b0d74c4c9edf",
+   "name": "fallback-table",
+   "x": 672,
+   "y": 192,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "areaDescriptionProperties",
+     "description": "https://example.org/configure-video-link",
+     "searchable": false,
+     "id": "53bbfc29-37c2-5a46-927a-d0762bd41053"
+    }
+   ]
+  },
+  {
+   "id": "b1a1b470-de0e-54e5-a636-49f5531d6e0c",
+   "name": "stamp-common",
+   "x": 416,
+   "y": 416,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "areaDescriptionProperties",
+     "description": "Common room || 談話室",
+     "searchable": false,
+     "id": "cf0624f3-0e91-5641-b958-f9863228ccba"
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ],
+ "metadata": {
+  "name": "Common room (Japanese modern)",
+  "description": "Template: common room for a partner school. Cafe, lounge, 6-seat table with a board, a shelf for the school's materials and a stamp.",
+  "copyright": "Map: CC-BY-SA 3.0. Art: LimeZu via WorkAdventure (see LICENSE.assets)."
+ }
+}

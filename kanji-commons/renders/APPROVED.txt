@@ -1,0 +1,14 @@
+# Room renders approved for use on the canvas (one path per line). Only use files listed here.
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/team-room__32px.png   # Team room (contemporary studio), 27x14 tiles, approved 25 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/washitsu__32px.png   # Washitsu, tatami meeting room (Japanese look), 14x11 tiles, approved 25 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/jp-specimen__alt-modern__32px.png   # Washitsu in the cooler 'modern' palette (skin alternative, not shipped), approved 25 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/common-studio__32px.png   # Common room, studio look, 24x16 tiles, approved 25 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/office-studio__32px.png   # Informant office, studio look, 13x11 tiles, approved 25 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/_kcjp_sheet_2x.png   # Our own Japanese pieces, overview sheet ALREADY at 2x on a neutral ground (do not scale again), approved 25 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/offices__32px.png   # Offices hallway, 16x8 tiles, approved 26 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/lobby__32px.png   # Entrance hub, 36x18 tiles: plaques above the doors, taller back wall, 和 noren; checked at 2x and 4x, 28 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/common-jp__32px.png   # Common room B, Japanese look, 24x16 tiles: long low table, zabuton, andon; checked at 2x and 3x, 28 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/office-jp__32px.png   # Office B, Japanese look, 13x11 tiles; checked at 2x, 28 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/practice__32px.png   # Practice room, 22x16 tiles: closed top frame, cushions on the mats; checked at 2x and 3x, 28 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/gallery__32px.png   # Gallery, 36x22 tiles: stand 5 desk; checked at 2x, 28 Nov
+/tmp/claude-0/-home-user-KanKyouKen/c7ffb529-6d00-5a67-943b-eb0431a6c49a/scratchpad/kc-world/renders/seminar__32px.png   # Seminar room, 30x20 tiles: calmer lamp and lounge chair, benches at the back; checked at 2x, 28 Nov

@@ -1,0 +1,924 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./lobby.tmj",
+ "metadata": {
+  "name": "Entrance / エントランス",
+  "description": "Kanji Commons entrance hall: arrival, welcome desk, directory and the doors to every room.",
+  "copyright": "Map: Kanji Commons. Tiles and entities: LimeZu (Modern Interiors/Office), WorkAdventure resources license, see LICENSE.assets."
+ },
+ "entities": {
+  "5fc6fc15-29ab-5662-92fc-439490add1a0": {
+   "prefabRef": {
+    "id": "KC Japanese:Andon Lamp:#FFE57B:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 447,
+   "y": 35,
+   "properties": []
+  },
+  "596b314a-0e8b-528b-8078-c56e166b99e0": {
+   "prefabRef": {
+    "id": "KC Japanese:Andon Lamp:#FFE57B:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 671,
+   "y": 35,
+   "properties": []
+  },
+  "03457da5-feec-5483-b858-a008107a2685": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bonsai Potted Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 512,
+   "y": 32,
+   "properties": []
+  },
+  "e438c35d-9a1c-5626-9e52-ed9325ba64b7": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Pachira Aquatica Potted Plant Big:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 1056,
+   "y": 83,
+   "properties": []
+  },
+  "c620b698-0c36-51d2-9ab5-d9323ec6b2b5": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bedroom Carpet Round:#C78C59:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 224,
+   "properties": []
+  },
+  "c01464da-ac86-56ca-94ef-951b3455fb49": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Receptionist Desk (Screen):#D9A16A:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 224,
+   "properties": []
+  },
+  "68d627ad-b817-56b6-83af-27dd89aa4332": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Info Sign:#4280DD:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 672,
+   "y": 224,
+   "properties": []
+  },
+  "261305da-d3d5-5063-a6cf-5da78a8e5581": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 720,
+   "y": 224,
+   "properties": []
+  },
+  "22d88442-019f-5146-ae81-b43e9b5168f7": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Couch:#A7A7A7:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 160,
+   "y": 183,
+   "properties": []
+  },
+  "fd8190e2-5045-5509-a6fb-602134dec3e9": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lobby Coffee Table:#C18B6C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 176,
+   "y": 243,
+   "properties": []
+  },
+  "edbabc2b-2b8b-5d37-bed1-555efede774d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lounge chair:#C8C1CF:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 144,
+   "y": 285,
+   "properties": []
+  },
+  "ba82fd5c-618d-5411-b861-2096b4a9f592": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lounge chair:#C8C1CF:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 208,
+   "y": 285,
+   "properties": []
+  },
+  "e3651da8-9956-5b52-b4e9-cc471fe5495b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Standing Lamp:#E0D0B2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 272,
+   "y": 160,
+   "properties": []
+  },
+  "fe5deb3a-48be-50b0-b0e9-debc7acba673": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Pachira Aquatica Potted Plant Medium:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 104,
+   "y": 176,
+   "properties": []
+  },
+  "407f77b6-c566-5b28-8bca-454249e9920b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Museum Pond:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 96,
+   "y": 416,
+   "properties": []
+  },
+  "b5369ac4-fa8e-5e75-bec7-9554f9a1e6f0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Lotus Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 119,
+   "y": 450,
+   "properties": []
+  },
+  "7c5098f3-1d75-59d5-bbdf-542ff2d6a9da": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lotus Plant:#63A650:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 171,
+   "y": 465,
+   "properties": []
+  },
+  "3c4af649-fc1c-58c8-b18d-aa457c1b6906": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Museum Bench:#A85F46:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 144,
+   "y": 384,
+   "properties": []
+  },
+  "bfd06102-6409-5394-b00c-5fc415275a75": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Plant:#3D6232:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 288,
+   "y": 480,
+   "properties": []
+  },
+  "cdc7a068-da31-5b71-981d-98b876e91f18": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Water Cooler:#6C6E85:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 1024,
+   "y": 216,
+   "properties": []
+  },
+  "e011918c-fc0f-5e79-abfb-69def736e5b8": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Coffee Machine On Table:#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 1052,
+   "y": 192,
+   "properties": []
+  },
+  "991acb73-d4e9-57ff-a91d-87ac41b0f295": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Cake Display (Small):#B68E79:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 928,
+   "y": 184,
+   "properties": []
+  },
+  "63c97c0f-f073-50cb-b836-2f10cff83f74": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Cake Display (Small):#D8696B:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 960,
+   "y": 184,
+   "properties": []
+  },
+  "095d3df4-2b26-5ba4-a40f-e43e750d1de0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Street Food Menu Sign:#E0B870:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 771,
+   "y": 266,
+   "properties": []
+  },
+  "15430250-f995-535f-bb4f-cd58b8198977": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wooden table (round):#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 832,
+   "y": 320,
+   "properties": []
+  },
+  "5c4a734f-1404-516f-a58a-0fc668151153": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Canteen chair:#BCD4D9:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 800,
+   "y": 319,
+   "properties": []
+  },
+  "82934e41-0c06-5adc-a259-762da24bacf0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Canteen chair:#BCD4D9:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 896,
+   "y": 319,
+   "properties": []
+  },
+  "950fd800-2224-5b20-a777-cb762cc89249": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wooden table (round):#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 960,
+   "y": 320,
+   "properties": []
+  },
+  "f24823b3-34db-569d-9ade-100c9e64f054": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Canteen chair:#BCD4D9:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 928,
+   "y": 319,
+   "properties": []
+  },
+  "f7360450-8e83-5d5b-a7fa-b1f82938e7f6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Canteen chair:#BCD4D9:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 1024,
+   "y": 319,
+   "properties": []
+  },
+  "f496a6ed-0091-5d22-9a92-c323e7b36eec": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wooden table (round):#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 832,
+   "y": 432,
+   "properties": []
+  },
+  "9dbc9248-e532-5437-a244-58165f8335db": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Canteen chair:#BCD4D9:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 800,
+   "y": 431,
+   "properties": []
+  },
+  "6280c66b-c4a5-5336-844d-a0640d690134": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Canteen chair:#BCD4D9:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 896,
+   "y": 431,
+   "properties": []
+  },
+  "b4ae06fd-89cf-5b65-8ac9-d31c99378662": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wooden table (round):#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 960,
+   "y": 432,
+   "properties": []
+  },
+  "fb23f8bc-a268-58d6-9ab7-1a0a2b440e2c": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Canteen chair:#BCD4D9:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 928,
+   "y": 431,
+   "properties": []
+  },
+  "4f5ed7c1-990a-5f77-acb6-7b331d32c751": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Canteen chair:#BCD4D9:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 1024,
+   "y": 431,
+   "properties": []
+  },
+  "5ed5da09-db7c-5e0a-986f-b10434a13c38": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Tea Table:#B06D4A:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 480,
+   "y": 422,
+   "properties": []
+  },
+  "89d9d735-86b5-567e-82b8-d9b79d49e9fe": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 460,
+   "y": 422,
+   "properties": []
+  },
+  "9c5f979d-cf1b-538e-9e02-6bf5cd26e2f6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 536,
+   "y": 408,
+   "properties": []
+  },
+  "46b5e74c-5f13-56e3-918d-08c227fcefec": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#AF6349:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 608,
+   "y": 422,
+   "properties": []
+  },
+  "70b52b48-3b47-533d-91d6-05350237de2d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 588,
+   "y": 424,
+   "properties": []
+  },
+  "3e7a35c2-7d2c-584e-b2ea-1bd579b4c5fa": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 664,
+   "y": 409,
+   "properties": []
+  },
+  "872bb931-3303-51a7-aa92-e4448f3c989e": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bonsai Potted Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 416,
+   "y": 392,
+   "properties": []
+  },
+  "3e09b6c8-d756-5177-8856-2be747c3b6a6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Vase:#D4CEC2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 704,
+   "y": 392,
+   "properties": []
+  }
+ },
+ "areas": [
+  {
+   "id": "768af844-b2ab-59e6-be13-13297157f882",
+   "x": 544,
+   "y": 224,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "name": "arrival",
+   "properties": [
+    {
+     "id": "10c036ca-07e5-4b90-8fff-8669890b5329",
+     "type": "start",
+     "isDefault": true
+    }
+   ]
+  },
+  {
+   "id": "9f847dfc-cb2c-5440-ba84-d6d5b04f658a",
+   "x": 128,
+   "y": 96,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "exit-offices",
+   "properties": [
+    {
+     "id": "fbfbfd7a-0892-42e8-b16d-5c0ac47af4b2",
+     "type": "exit",
+     "url": "../offices/offices.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "4789346d-38ad-5e76-aaa9-88ad9b9f2459",
+   "x": 128,
+   "y": 160,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "from-offices",
+   "properties": [
+    {
+     "id": "ee512e71-773b-4e3b-8649-95c81873d639",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "ab372662-6027-5007-a61d-aeaf692425bb",
+   "x": 96,
+   "y": 128,
+   "width": 96,
+   "height": 64,
+   "visible": true,
+   "name": "sign-offices",
+   "properties": [
+    {
+     "id": "7efe9718-c939-42f8-9c72-1494105b0766",
+     "type": "tooltipPropertyData",
+     "content": "Offices · オフィス",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "8b8728c8-be54-5c1d-9dbb-24988673e3fc",
+   "x": 224,
+   "y": 96,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "exit-seminar",
+   "properties": [
+    {
+     "id": "7b1e953d-7cd3-4dd3-8dc5-ecf9ad203b0b",
+     "type": "exit",
+     "url": "../seminar/seminar.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "93c1a1b8-70fa-5dd7-9fda-d5168a2744cf",
+   "x": 224,
+   "y": 160,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "from-seminar",
+   "properties": [
+    {
+     "id": "233c391c-5108-4e6d-89ac-b6221f5c320a",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "da1474eb-204a-5236-86bd-7a122aa7e1ae",
+   "x": 192,
+   "y": 128,
+   "width": 96,
+   "height": 64,
+   "visible": true,
+   "name": "sign-seminar",
+   "properties": [
+    {
+     "id": "4c2e6b17-fcaf-4529-a175-65e5e4ebf7b3",
+     "type": "tooltipPropertyData",
+     "content": "Seminar room · セミナー室",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "1f2c9bed-368b-5141-aba3-227c8aca5a1e",
+   "x": 320,
+   "y": 96,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "exit-team-room",
+   "properties": [
+    {
+     "id": "e8bfad67-5904-4975-be94-d1166112567e",
+     "type": "exit",
+     "url": "../team-room/team-room.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "fa03c4b3-d4e4-572c-bcd4-6b2bfdf59f19",
+   "x": 320,
+   "y": 160,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "from-team-room",
+   "properties": [
+    {
+     "id": "30c82abb-fe10-4898-9b35-a58f5e03f4c4",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "5ac9da07-8bd6-59eb-abc6-efbdc35a44a8",
+   "x": 288,
+   "y": 128,
+   "width": 96,
+   "height": 64,
+   "visible": true,
+   "name": "sign-team-room",
+   "properties": [
+    {
+     "id": "c48e2796-3708-47db-860c-da8d8fe051c9",
+     "type": "tooltipPropertyData",
+     "content": "Team room · チームルーム",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "199896ce-60eb-5606-9dde-2078d6b48fed",
+   "x": 800,
+   "y": 96,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "exit-common-studio",
+   "properties": [
+    {
+     "id": "1a4f027b-8a74-46dd-b96e-b86e1254ed59",
+     "type": "exit",
+     "url": "../common-studio/common-studio.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "d58f1e1e-1f07-5dae-9581-dd2f599f133d",
+   "x": 800,
+   "y": 160,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "from-common-studio",
+   "properties": [
+    {
+     "id": "130192dd-5ae1-4a1c-ae30-7be2054bd880",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "b0a4dd4f-c3c2-5a51-ba37-9c4551731ad4",
+   "x": 768,
+   "y": 128,
+   "width": 96,
+   "height": 64,
+   "visible": true,
+   "name": "sign-common-studio",
+   "properties": [
+    {
+     "id": "8658e532-b888-4c3b-bb1e-e5fa1ef11a2f",
+     "type": "tooltipPropertyData",
+     "content": "Common room A · 談話室 A",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "8f60ecbb-c21a-5fe4-b2d5-2aad680d6415",
+   "x": 896,
+   "y": 96,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "exit-common-jp",
+   "properties": [
+    {
+     "id": "e048342c-cb3c-4098-9328-04d192967211",
+     "type": "exit",
+     "url": "../common-jp/common-jp.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "1686db52-d0ff-5dad-abb7-e14ca2029f74",
+   "x": 896,
+   "y": 160,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "from-common-jp",
+   "properties": [
+    {
+     "id": "bd617527-817a-4134-bb23-814498cb0d5f",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "25edab70-251a-5bd8-80a9-64cb28a7c29f",
+   "x": 864,
+   "y": 128,
+   "width": 96,
+   "height": 64,
+   "visible": true,
+   "name": "sign-common-jp",
+   "properties": [
+    {
+     "id": "123572ab-f716-40a5-98b1-277e83c9779c",
+     "type": "tooltipPropertyData",
+     "content": "Common room B · 談話室 B",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "3c4ac37d-fbc0-5441-9d8b-0b9575da76da",
+   "x": 992,
+   "y": 96,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "exit-gallery",
+   "properties": [
+    {
+     "id": "560e3df2-1a92-4bd2-910c-1de0fbe1b24a",
+     "type": "exit",
+     "url": "../gallery/gallery.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "ed4f87a3-c520-54c4-b3ce-d8606ac54548",
+   "x": 992,
+   "y": 160,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "from-gallery",
+   "properties": [
+    {
+     "id": "daa81ef1-9470-42b3-9d32-f1446d57f997",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "4a16171e-9350-5692-9ead-9fa43a117ed1",
+   "x": 960,
+   "y": 128,
+   "width": 96,
+   "height": 64,
+   "visible": true,
+   "name": "sign-gallery",
+   "properties": [
+    {
+     "id": "deea35c1-6cb3-43dc-9bd3-169d93e6311a",
+     "type": "tooltipPropertyData",
+     "content": "Gallery · ギャラリー",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "00a14edb-d384-538b-b289-232a1872fff0",
+   "x": 544,
+   "y": 32,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "exit-practice",
+   "properties": [
+    {
+     "id": "ac444f3e-7aa3-4489-bc8e-f2619852b708",
+     "type": "exit",
+     "url": "../practice/practice.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "6de7aa0b-64e8-5aeb-8315-94fe873b8fe2",
+   "x": 544,
+   "y": 96,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "from-practice",
+   "properties": [
+    {
+     "id": "6ca48676-238d-48a5-a9ba-772cfdc52ba6",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "4a780fe6-47c6-5227-a66f-035c9318fdca",
+   "x": 512,
+   "y": 64,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "name": "sign-practice",
+   "properties": [
+    {
+     "id": "7ab287a0-c68b-40d6-9de3-e8bc81fd2717",
+     "type": "tooltipPropertyData",
+     "content": "Practice room · 練習室",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "65628835-8d65-5c36-92f6-f55379d55e04",
+   "x": 32,
+   "y": 96,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "exit-washitsu",
+   "properties": [
+    {
+     "id": "0d1a25c0-d7ea-4029-bbf4-1bcfb2871701",
+     "type": "exit",
+     "url": "../washitsu/washitsu.wam",
+     "areaName": "arrival"
+    }
+   ]
+  },
+  {
+   "id": "655bc9b6-17e2-5940-a905-31e85b8c7bce",
+   "x": 32,
+   "y": 160,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "from-washitsu",
+   "properties": [
+    {
+     "id": "6cbf063c-c082-4b42-8564-8a67a2b17499",
+     "type": "start",
+     "isDefault": false
+    }
+   ]
+  },
+  {
+   "id": "6afeeb7b-13d8-55de-b6ec-97b33c4f800c",
+   "x": 32,
+   "y": 128,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "name": "sign-washitsu",
+   "properties": [
+    {
+     "id": "985db0f0-81af-4b13-ab00-8327293ab83d",
+     "type": "tooltipPropertyData",
+     "content": "Washitsu · 和室",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "3729e25b-7014-52a4-8512-920b92fefed7",
+   "x": 640,
+   "y": 288,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "info-directory",
+   "properties": [
+    {
+     "id": "90392a64-e8ed-41ee-a2b2-50bb712425c2",
+     "type": "areaDescriptionProperties",
+     "description": "Welcome to Kanji Commons. Straight ahead, behind the blue noren: the Practice room, a short guided tour you can do on your own. Doors on the left: Washitsu (tatami meeting room, behind the brown noren), Offices, Seminar room, Team room. Doors on the right: Common room A (studio look) and Common room B (Japanese look), one per partner school, and the Gallery (library, exhibitions, demos). The host at the welcome desk is happy to help. || 漢字コモンズへようこそ。正面の藍色ののれんの奥は練習室です（一人でもできる短いガイド付きツアー）。左側の扉：和室（茶色ののれん、畳の会議室）、オフィス、セミナー室、チームルーム。右側の扉：談話室A（スタジオ風）・談話室B（和風）（パートナー校ごと）、ギャラリー（ライブラリー・展示・デモ）。受付のホストがご案内します。",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "6043f088-aafa-5226-a37f-163e679f75fc",
+   "x": 320,
+   "y": 320,
+   "width": 32,
+   "height": 32,
+   "visible": true,
+   "name": "stamp-lobby",
+   "properties": [
+    {
+     "id": "dae25754-9b27-4c30-821e-4f96fcffa215",
+     "type": "areaDescriptionProperties",
+     "description": "Entrance || エントランス",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "f5e27777-0aeb-5dd3-a5e6-5b5ee0094699",
+   "x": 704,
+   "y": 288,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "fallback-lobby",
+   "properties": [
+    {
+     "id": "c8a86270-ce24-49cf-9113-a60a47e97435",
+     "type": "areaDescriptionProperties",
+     "description": "https://example.org/configure-video-link",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "fcc99357-ca51-5dff-a171-54fba2311395",
+   "x": 768,
+   "y": 192,
+   "width": 352,
+   "height": 352,
+   "visible": true,
+   "name": "cafe",
+   "properties": []
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ]
+}

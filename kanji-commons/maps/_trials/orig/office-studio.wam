@@ -1,0 +1,361 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./office-studio.tmj",
+ "entities": {
+  "bb24b158-c2e4-5832-afa0-e980b0ca401b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Window 2x1:#63412f:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 32,
+   "y": 38,
+   "properties": []
+  },
+  "f9cc95d0-4402-52d4-82d0-5a87406bb6d8": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Cupboard 2x3:#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 96,
+   "y": 24,
+   "properties": []
+  },
+  "3fb43d6c-8f45-5ccc-9f2d-fcdba9a49b45": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Wall Certificate:#D8D0E0:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 144,
+   "y": 28,
+   "properties": []
+  },
+  "8c6af43b-b59b-5438-9205-4cb2d5427c9a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Wall Medal with Certificate:#568D61:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 176,
+   "y": 26,
+   "properties": []
+  },
+  "9468aabf-ede3-5cdd-a2b9-1f5bc018f4c6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Whiteboard:#EBE4F2:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 256,
+   "y": 26,
+   "properties": []
+  },
+  "73225282-560e-565a-b981-02d0335ae2a6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Window 2x1:#63412f:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 320,
+   "y": 38,
+   "properties": []
+  },
+  "7e058030-65cd-539e-a8cd-150568a5b2ea": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Office Chair Tall:#CA8854:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 64,
+   "y": 124,
+   "properties": []
+  },
+  "6eba5798-5f2e-574f-9c89-70ded002243f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Desk:#C1B092:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 32,
+   "y": 160,
+   "properties": []
+  },
+  "e1ee474f-3220-5280-bb40-083512d2ace6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Dekstop Monitor:#565972:Up",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 66,
+   "y": 141,
+   "properties": []
+  },
+  "b4186975-c046-581c-bf3e-34709e8ddbb0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Pile:#4280DD:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 88,
+   "y": 174,
+   "properties": []
+  },
+  "6665f446-7d80-5710-976c-01b9e27fef94": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Standing Lamp:#E0D0B2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 128,
+   "y": 132,
+   "properties": []
+  },
+  "9a6fd565-2a83-53c3-8749-db7af22a0fb5": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Gym Mat 3x3:#6C6E85:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 240,
+   "y": 150,
+   "properties": []
+  },
+  "e8d50fc0-ff8b-51d1-aad3-15b5d0ad6f9a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wooden table (round):#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 256,
+   "y": 160,
+   "properties": []
+  },
+  "02f5bcbb-78ce-575b-95e4-f2b94bcf7e28": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lounge chair:#D4A23A:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 220,
+   "y": 165,
+   "properties": []
+  },
+  "90e78e7c-420c-53b3-b3a6-9a4d8e677fde": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lounge chair:#D4A23A:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 292,
+   "y": 165,
+   "properties": []
+  },
+  "1311447f-6e4a-5d31-9238-a641894d2abf": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lounge chair:#D4A23A:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 256,
+   "y": 210,
+   "properties": []
+  },
+  "bb2ebe68-c94a-56a0-9815-4ee5cd67b809": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 352,
+   "y": 224,
+   "properties": []
+  },
+  "8f64006c-45f2-58a7-b322-b45a105895e3": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Strelitzia (big):#5D994C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 22,
+   "y": 224,
+   "properties": []
+  },
+  "5071f7d8-210a-5d6f-b94c-bf8270f28aa2": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Cloth Rack (Stand):#8B8BAB:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 236,
+   "properties": []
+  },
+  "ea79441d-0f6b-505e-853c-2689ea0e9270": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Pachira Aquatica Potted Plant Medium:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 40,
+   "properties": []
+  }
+ },
+ "areas": [
+  {
+   "id": "f760213d-3ba6-5eac-9354-570cb6e56b7f",
+   "name": "personal-office",
+   "x": 32,
+   "y": 96,
+   "width": 352,
+   "height": 224,
+   "visible": true,
+   "properties": [
+    {
+     "type": "personalAreaPropertyData",
+     "accessClaimMode": "dynamic",
+     "allowedTags": [
+      "informant"
+     ],
+     "ownerId": null,
+     "id": "635f7808-5c73-5d71-93ba-12f79ff8470f"
+    }
+   ]
+  },
+  {
+   "id": "a9b2a8e5-1b01-5474-8040-16b49fc6efc8",
+   "name": "arrival",
+   "x": 160,
+   "y": 256,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "start",
+     "isDefault": true,
+     "id": "9f5adfd3-62c6-5a03-8e4e-26f4f2685df5"
+    }
+   ]
+  },
+  {
+   "id": "7c53cd35-4388-52d0-a909-8c8d20d92cd8",
+   "name": "exit-lobby",
+   "x": 160,
+   "y": 320,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "exit",
+     "url": "../lobby/lobby.wam",
+     "areaName": "from-offices",
+     "id": "7515cc5b-1713-5dbd-a410-423e9a18b8ad"
+    }
+   ]
+  },
+  {
+   "id": "f60ab217-c254-5554-9eb3-16ed703f917f",
+   "name": "door-sign",
+   "x": 128,
+   "y": 256,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "tooltipPropertyData",
+     "content": "Office · オフィス",
+     "duration": 4,
+     "id": "cc227b87-40d2-5a51-a0b0-83467b5e5834"
+    }
+   ]
+  },
+  {
+   "id": "4975c742-bcd8-5a0f-88ec-98a6e73b1a84",
+   "name": "board-office",
+   "x": 256,
+   "y": 96,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "openWebsite",
+     "link": "https://example.org/configure-board",
+     "trigger": "onaction",
+     "newTab": false,
+     "closable": true,
+     "id": "5c85a297-fb49-543b-a720-bc2d26d6482c"
+    }
+   ]
+  },
+  {
+   "id": "2dd25d9a-ff79-5a05-a4b2-726c19e8ce4e",
+   "name": "meet-office",
+   "x": 224,
+   "y": 128,
+   "width": 160,
+   "height": 128,
+   "visible": true,
+   "properties": [
+    {
+     "type": "livekitRoomProperty",
+     "roomName": "kc-office-studio-office",
+     "livekitRoomConfig": {
+      "startWithAudioMuted": true,
+      "startWithVideoMuted": false
+     },
+     "id": "4cf00db8-92cf-5d46-92e2-145d6bd8ab41"
+    },
+    {
+     "type": "highlight",
+     "id": "c2ca1a3b-ff0a-5cff-a748-e305b782e4a2"
+    }
+   ]
+  },
+  {
+   "id": "e0e7972b-d365-53fa-8e75-211a9ec9b709",
+   "name": "fallback-office",
+   "x": 320,
+   "y": 256,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "areaDescriptionProperties",
+     "description": "https://example.org/configure-video-link",
+     "searchable": false,
+     "id": "7d4c9e7e-cedc-5f1d-99ca-d01f21005998"
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ],
+ "metadata": {
+  "name": "Informant office (studio)",
+  "description": "Template: personal office for one informant. Desk, guest table for three with a board, plain video spot, claimable personal area.",
+  "copyright": "Map: CC-BY-SA 3.0. Art: LimeZu via WorkAdventure (see LICENSE.assets)."
+ }
+}

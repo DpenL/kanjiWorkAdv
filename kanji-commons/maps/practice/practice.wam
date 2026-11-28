@@ -1,0 +1,667 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./practice.tmj",
+ "metadata": {
+  "name": "Practice room / 練習室",
+  "description": "A calm Japanese-modern studio with a short guided course for first-time visitors. Works solo: start at the garden pond and follow the paper lamps around the room.",
+  "copyright": "Map: Kanji Commons. Tiles and entities: LimeZu (Modern Interiors/Office), WorkAdventure resources license, see LICENSE.assets."
+ },
+ "entities": {
+  "cf438140-4bdc-5192-846a-712270e7ff7a": {
+   "prefabRef": {
+    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 287,
+   "y": 371,
+   "properties": []
+  },
+  "06a2829c-30db-5b6d-b170-bf406bf548d8": {
+   "prefabRef": {
+    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 383,
+   "y": 371,
+   "properties": []
+  },
+  "156fda76-9b07-53fc-9dcd-a463da5c49d2": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Slipper:#AB9078:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 320,
+   "y": 352,
+   "properties": []
+  },
+  "78e8fd4e-3ce5-5d4e-8abb-2edf0f3dd8c5": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Slipper:#74AABF:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 352,
+   "properties": []
+  },
+  "5de577cf-fac0-5b19-bdbe-b1093067f7a5": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Hat Rack:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 416,
+   "y": 384,
+   "properties": []
+  },
+  "4a7e3b84-a4e7-5550-bcbe-da299eabcb97": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Museum Pond:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 160,
+   "y": 192,
+   "properties": []
+  },
+  "8c03976c-ad2a-55ad-a6bc-ce94873c263b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Lotus Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 192,
+   "y": 236,
+   "properties": []
+  },
+  "15e2d295-c25f-502b-83a1-b7eec286e2a1": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lotus Plant:#EBE4F2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 256,
+   "y": 262,
+   "properties": []
+  },
+  "c5b5197b-5191-5600-be54-d6cb9b70865b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 320,
+   "y": 192,
+   "properties": []
+  },
+  "a1fb7ce1-4140-5a69-9bae-b3f117c1e9c8": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 128,
+   "y": 160,
+   "properties": []
+  },
+  "bb3f63ef-404b-52bb-98f2-98e57b8edf0e": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Rock:#D9CABA:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 128,
+   "y": 288,
+   "properties": []
+  },
+  "65cca93c-0f74-5764-ba43-3a8b6b14d250": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Rock:#C2AA93:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 320,
+   "y": 301,
+   "properties": []
+  },
+  "19b881f8-8705-5729-b120-c6824a65680b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Rock:#AC8E72:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 352,
+   "y": 307,
+   "properties": []
+  },
+  "267aa34e-888a-568e-8d07-8b2537828b67": {
+   "prefabRef": {
+    "id": "LimeZu Modern Exterior:Rock:#CCB8A4:Down",
+    "collectionName": "LimeZu Modern Exterior"
+   },
+   "x": 336,
+   "y": 160,
+   "properties": []
+  },
+  "71498284-a14d-5f61-847a-7644fa85b025": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Pinboard:#BE7149:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 64,
+   "y": 22,
+   "properties": []
+  },
+  "7a4d153f-526b-54c7-bec7-82078dcb14ee": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Carpet 2x2:#787B69:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 64,
+   "y": 96,
+   "properties": []
+  },
+  "60511c70-5263-5fae-a5a7-0387b78875f4": {
+   "prefabRef": {
+    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 127,
+   "y": 51,
+   "properties": []
+  },
+  "f08054fd-c02e-56ae-af09-b97b6eedb431": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Museum Bench:#A85F46:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 192,
+   "y": 64,
+   "properties": []
+  },
+  "894e99ed-bd83-55bd-a6a3-8348da8d2f34": {
+   "prefabRef": {
+    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 287,
+   "y": 51,
+   "properties": []
+  },
+  "88535917-0bc8-5e0c-8b25-27e60165b14a": {
+   "prefabRef": {
+    "id": "KC Japanese:Enso Scroll:#566279:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 352,
+   "y": 0,
+   "properties": []
+  },
+  "9bb77243-25cc-5f47-bec0-128aa66ae959": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#AF6349:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 480,
+   "y": 128,
+   "properties": []
+  },
+  "da590f4a-a178-585b-99d7-fd48325b1e3d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 460,
+   "y": 120,
+   "properties": []
+  },
+  "cf40eaae-6e75-520b-b9bf-a326abe660b0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 460,
+   "y": 140,
+   "properties": []
+  },
+  "0a835145-8e38-5dc6-b24d-3c6955ef40a2": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 536,
+   "y": 105,
+   "properties": []
+  },
+  "987002b6-162e-5a6f-b242-b2301c93882a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 536,
+   "y": 125,
+   "properties": []
+  },
+  "8aeacb2b-22f6-5610-95c7-6dc7a157f46f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Carpet 2x2:#787B69:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 608,
+   "y": 96,
+   "properties": []
+  },
+  "1762ee70-0f1d-5473-856b-99280593f31e": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Tea Table:#B06D4A:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 448,
+   "y": 288,
+   "properties": []
+  },
+  "69f0c993-07be-50ee-9547-e8273fd1f08d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 428,
+   "y": 288,
+   "properties": []
+  },
+  "26196395-e9c6-534d-b0df-b56ad2723e51": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 504,
+   "y": 274,
+   "properties": []
+  },
+  "406a731a-eb9f-5ab7-ac1e-100914b091e8": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Stand Full:#E63F38:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 320,
+   "properties": []
+  },
+  "a5d6c6a5-9b50-5dd6-81a3-561da6e1aecb": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Carpet 2x2:#787B69:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 416,
+   "properties": []
+  },
+  "6ff8c025-fab2-529a-86b8-811d28bf2c3f": {
+   "prefabRef": {
+    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 607,
+   "y": 371,
+   "properties": []
+  },
+  "f84ed9fe-7141-5936-afbe-835f71bff933": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 640,
+   "y": 384,
+   "properties": []
+  },
+  "a2cf2f4b-31ce-50a5-8c0d-9f8eda6de151": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Strelitzia (big):#5D994C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 224,
+   "properties": []
+  },
+  "9e710bbf-20b3-5335-a0bc-6f2068f0f35f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 384,
+   "properties": []
+  },
+  "68ece020-d1c7-5d31-8eeb-5dd4c21ce4d2": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#676980:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 128,
+   "y": 352,
+   "properties": []
+  },
+  "2dbcb43b-0c40-5af7-a5f4-2fe3950bcfc1": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 104,
+   "y": 356,
+   "properties": []
+  },
+  "494fd92c-1f8c-53c3-8203-bcd4bb368b73": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Paper Document:#BEB5A6:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 137,
+   "y": 335,
+   "properties": []
+  },
+  "19138a5a-81c6-55d6-b868-e1fc574da1c6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Stationery:#39A9B4:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 158,
+   "y": 361,
+   "properties": []
+  },
+  "5994f36f-7aa6-43ed-91a1-d359a66838f8": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 624,
+   "y": 96,
+   "properties": []
+  },
+  "ef2349cb-cb35-4736-8e33-5e9057f16d86": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Pillow:#8D736D:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 64,
+   "y": 96,
+   "properties": []
+  },
+  "1e2a2683-adeb-4ee3-b264-63336c9e6b05": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Pillow:#8D736D:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 96,
+   "y": 96,
+   "properties": []
+  },
+  "d5d8b9ab-2307-41f6-9f99-1f78863ff8f0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Pillow:#8D736D:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 416,
+   "properties": []
+  },
+  "dbeb45ba-35a3-4c33-9722-5b52293aa01a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Pillow:#8D736D:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 576,
+   "y": 416,
+   "properties": []
+  }
+ },
+ "areas": [
+  {
+   "id": "7d348001-badc-52fc-9077-ce360bf4e898",
+   "x": 320,
+   "y": 416,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "name": "arrival",
+   "properties": [
+    {
+     "id": "ce098536-a8bf-46d9-862b-2029874edc34",
+     "type": "start",
+     "isDefault": true
+    }
+   ]
+  },
+  {
+   "id": "3dc00c98-c0bd-5748-9923-621e6cf291f3",
+   "x": 128,
+   "y": 320,
+   "width": 256,
+   "height": 64,
+   "visible": true,
+   "name": "step-1-walk",
+   "properties": [
+    {
+     "id": "ebfc8647-3cdd-4550-b8ff-553daf5aa794",
+     "type": "areaDescriptionProperties",
+     "description": "Walk to the little garden pond in front of you. Use the arrow keys, or right-click the spot. || 目の前にある小さな庭の池まで歩いてみましょう。矢印キーを使うか、その場所を右クリックしてください。",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "3781b6ea-b057-5780-acc8-6b5c285f3c76",
+   "x": 32,
+   "y": 64,
+   "width": 128,
+   "height": 96,
+   "visible": true,
+   "name": "info-board",
+   "properties": [
+    {
+     "id": "6bd97ff8-c3e4-4c9d-8aa6-1ccbba84d0fb",
+     "type": "areaDescriptionProperties",
+     "description": "Welcome to Kanji Commons! Meetings happen at tables: walk into a table area and the call starts by itself, with your microphone off. Walk away to leave. If sound or video fails, the 'Video link' button at the top opens the same meeting as a plain video call. || Kanji Commonsへようこそ。会議はテーブルで行います。テーブルのエリアに入ると通話が自動的に始まります（マイクは最初オフです）。エリアから離れると退出できます。音声や映像がうまくいかないときは、画面上部の「ビデオ通話リンク」ボタンから、同じ会議に通常のビデオ通話で参加できます。",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "0311353b-3a02-5c6b-9a5b-0d7790ccda4d",
+   "x": 32,
+   "y": 64,
+   "width": 128,
+   "height": 96,
+   "visible": true,
+   "name": "step-2-board-space",
+   "properties": [
+    {
+     "id": "8aa55515-cb54-4408-85e2-66d0524e253c",
+     "type": "areaDescriptionProperties",
+     "description": "Go to the notice board on the wall, top left, and press SPACE to read it. || 左上の壁にある掲示板の前まで行き、スペースキーを押して読んでみましょう。",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "53250902-e7d8-5119-90b7-843beedbc3fb",
+   "x": 160,
+   "y": 64,
+   "width": 128,
+   "height": 96,
+   "visible": true,
+   "name": "step-3-bar-space",
+   "properties": [
+    {
+     "id": "6cedce01-5b3f-4a29-aa0c-2b79f019598b",
+     "type": "areaDescriptionProperties",
+     "description": "Sit on the bench by the shoji window. Find the microphone and camera buttons in the bar at the top. Press SPACE when you've found them. || 障子窓のそばのベンチに座りましょう。画面上部のバーにあるマイクとカメラのボタンを探して、見つけたらスペースキーを押してください。",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "478dcea1-6b09-58c3-8c64-00fdd89f14c0",
+   "x": 416,
+   "y": 64,
+   "width": 192,
+   "height": 192,
+   "visible": true,
+   "name": "meet-practice",
+   "properties": [
+    {
+     "id": "ef8307c8-7810-452c-8291-42487c827a58",
+     "type": "livekitRoomProperty",
+     "roomName": "kc-practice-practice",
+     "livekitRoomConfig": {
+      "startWithAudioMuted": true,
+      "startWithVideoMuted": false
+     }
+    },
+    {
+     "id": "c2c658c4-4325-4aaf-8551-fc2af33f29bc",
+     "type": "highlight"
+    }
+   ]
+  },
+  {
+   "id": "1e069853-9d70-55be-91c8-1bc237932101",
+   "x": 416,
+   "y": 64,
+   "width": 192,
+   "height": 192,
+   "visible": true,
+   "name": "step-4-table",
+   "properties": [
+    {
+     "id": "0f9f00b3-4157-40b2-b6da-060105f72737",
+     "type": "areaDescriptionProperties",
+     "description": "Step onto the tatami at the low table. A meeting starts, just with you: check that you can see and hear yourself. || 低いテーブルのある畳に上がってみましょう。あなただけの会議が始まります。自分の映像と音声を確かめてください。",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "56cfdd40-d4d5-5477-85d6-68ae955c17f1",
+   "x": 608,
+   "y": 64,
+   "width": 64,
+   "height": 96,
+   "visible": true,
+   "name": "fallback-practice",
+   "properties": [
+    {
+     "id": "eb8b5441-df9d-47f2-abc5-f8a5196f086c",
+     "type": "areaDescriptionProperties",
+     "description": "https://example.org/configure-video-link",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "dbb2a94b-fe49-5ac5-a433-0e8870e5c61a",
+   "x": 608,
+   "y": 64,
+   "width": 64,
+   "height": 96,
+   "visible": true,
+   "name": "step-5-video",
+   "properties": [
+    {
+     "id": "57b93135-01d6-4f02-8e3f-530f38527528",
+     "type": "areaDescriptionProperties",
+     "description": "Find the 'Video link' button at the top and click it. It's your backup if sound or video fails. You can also press SPACE under the video sign next to the table. || 画面上部の「ビデオ通話リンク」ボタンを探して、クリックしてみましょう。音声や映像がうまくいかないときの予備の入り口です。テーブル横の「ビデオ」の看板の下でスペースキーを押しても開けます。",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "ee5c4f75-09ec-522d-910c-24e922c1419e",
+   "x": 512,
+   "y": 384,
+   "width": 128,
+   "height": 96,
+   "visible": true,
+   "name": "step-6-card",
+   "properties": [
+    {
+     "id": "f21f8556-8784-4b55-a686-3ce8c5a810f6",
+     "type": "areaDescriptionProperties",
+     "description": "Walk to the stamp book, then open 'My card' in the apps menu to see your stamps. || スタンプ帳の前まで歩き、アプリメニューの「マイカード」を開いて、スタンプを見てみましょう。",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "8cab83be-36e9-5ba6-aac9-635a02b7dea5",
+   "x": 416,
+   "y": 288,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "name": "cafe",
+   "properties": []
+  },
+  {
+   "id": "f04858cf-d44f-5adb-b8ef-a0c579e1f8e3",
+   "x": 288,
+   "y": 384,
+   "width": 128,
+   "height": 96,
+   "visible": true,
+   "name": "step-7-door",
+   "properties": [
+    {
+     "id": "110adac5-597f-4719-bfc4-83c06984c215",
+     "type": "areaDescriptionProperties",
+     "description": "Walk back to the door to the lobby. You're done. See you at the table! || ロビーへ戻るドアまで歩きましょう。これで練習は完了です。テーブルでお会いしましょう！",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "c3608930-83d7-5fd8-95e9-b2e23437b6fe",
+   "x": 320,
+   "y": 480,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "exit-lobby",
+   "properties": [
+    {
+     "id": "bf73f7e1-d5d5-4fca-94ed-955c93a704d6",
+     "type": "exit",
+     "url": "../lobby/lobby.wam",
+     "areaName": "from-practice"
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ]
+}

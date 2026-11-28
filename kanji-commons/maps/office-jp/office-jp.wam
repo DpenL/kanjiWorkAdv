@@ -1,0 +1,369 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./office-jp.tmj",
+ "entities": {
+  "ddd401b0-ba6c-57de-b287-1b53ece1a306": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Cupboard 2x3:#D0BE9C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 96,
+   "y": 24,
+   "properties": []
+  },
+  "eb7959bd-6842-5901-b948-29b3f2dd6a34": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Sarura Art:#D4CEC2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 166,
+   "y": 31,
+   "properties": []
+  },
+  "fd50f5c6-5449-5aa9-9021-f040084dd510": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Vase:#B8ADA2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 194,
+   "y": 50,
+   "properties": []
+  },
+  "1dfa08d7-49dd-545c-84e6-767c3fe5242d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Chalkboard:#414156:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 256,
+   "y": 26,
+   "properties": []
+  },
+  "a526a710-8417-5e1c-91d7-ff89adf5af47": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 64,
+   "y": 140,
+   "properties": []
+  },
+  "8e135391-22e8-561e-bed1-7ec2784cac5f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#AF6349:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 46,
+   "y": 169,
+   "properties": []
+  },
+  "d31e8dbb-12d0-5664-84ff-319aab6df92f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Book Pile:#4280DD:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 58,
+   "y": 176,
+   "properties": []
+  },
+  "25e96896-36e8-5a42-b0ba-6efe182309fb": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Paper Document:#BEB5A6:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 80,
+   "y": 153,
+   "properties": []
+  },
+  "a7880ce7-731d-5a36-a63a-44fe964e28da": {
+   "prefabRef": {
+    "id": "KC Japanese:Andon Lamp:#FFE57B:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 127,
+   "y": 151,
+   "properties": []
+  },
+  "2bd71121-0679-5759-bc7c-4f9eb7306dc5": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Tea Table:#B06D4A:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 254,
+   "y": 156,
+   "properties": []
+  },
+  "2a918960-3659-5ed3-9332-b775d3769467": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 229,
+   "y": 159,
+   "properties": []
+  },
+  "63c7e1e8-7b2c-5ed9-a6f1-90b987bad0c0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 315,
+   "y": 144,
+   "properties": []
+  },
+  "f53c0911-60cd-5939-8cf5-3afd20c452a4": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 272,
+   "y": 206,
+   "properties": []
+  },
+  "c9968c52-70b5-5711-a50f-a3e8dbcc5539": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 352,
+   "y": 224,
+   "properties": []
+  },
+  "d650e6a8-eff3-5d99-9477-661ab7b7dda0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 224,
+   "properties": []
+  },
+  "92aae5a0-f63f-5f23-b12e-30a9597c40cd": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bonsai Potted Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 72,
+   "properties": []
+  },
+  "ca27cb92-6102-56ff-a145-4e5a5c7d2ff1": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Slipper:#AB9078:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 132,
+   "y": 292,
+   "properties": []
+  },
+  "432ec059-27ef-50a8-8004-7ab6196f3ac4": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Small Drawer:#916662:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 271,
+   "properties": []
+  },
+  "a0491082-6990-59ac-93bd-92aff5538f36": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Flower Vase:#764BC0:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 247,
+   "properties": []
+  }
+ },
+ "areas": [
+  {
+   "id": "128f1140-d383-5fb6-b15d-40b75b94bf8b",
+   "name": "personal-office",
+   "x": 32,
+   "y": 96,
+   "width": 352,
+   "height": 224,
+   "visible": true,
+   "properties": [
+    {
+     "type": "personalAreaPropertyData",
+     "accessClaimMode": "dynamic",
+     "allowedTags": [
+      "informant"
+     ],
+     "ownerId": null,
+     "id": "49156a49-fd95-5d24-b55e-308f36d26f5f"
+    }
+   ]
+  },
+  {
+   "id": "0d48bf04-1857-5224-a23b-2ce9837b1eae",
+   "name": "arrival",
+   "x": 160,
+   "y": 256,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "start",
+     "isDefault": true,
+     "id": "c775b538-e291-5177-9a60-d023905cdfad"
+    }
+   ]
+  },
+  {
+   "id": "55a418e1-f9ae-523b-82f4-5f05037bb0ae",
+   "name": "exit-lobby",
+   "x": 160,
+   "y": 320,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "exit",
+     "url": "../offices/offices.wam",
+     "areaName": "from-office-jp",
+     "id": "fb3cefc9-a79a-52ba-aaec-9599334f61d1"
+    }
+   ]
+  },
+  {
+   "id": "7c18f02e-9dfb-5e78-bd39-f19f4b8b3665",
+   "name": "door-sign",
+   "x": 128,
+   "y": 256,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "tooltipPropertyData",
+     "content": "Office · オフィス",
+     "duration": 4,
+     "id": "a5039d3a-f9e4-5d98-bd25-050102b473d8"
+    }
+   ]
+  },
+  {
+   "id": "3cd62f21-585e-59d3-9b55-9225d95ce582",
+   "name": "board-office",
+   "x": 256,
+   "y": 96,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "openWebsite",
+     "link": "https://example.org/configure-board",
+     "trigger": "onaction",
+     "newTab": false,
+     "closable": true,
+     "id": "fde8567f-18df-5009-9e69-ffbf2bf29f1e"
+    }
+   ]
+  },
+  {
+   "id": "60d37c16-b0e5-5dfb-9bb1-e0f7ee36d485",
+   "name": "meet-office",
+   "x": 224,
+   "y": 128,
+   "width": 160,
+   "height": 128,
+   "visible": true,
+   "properties": [
+    {
+     "type": "livekitRoomProperty",
+     "roomName": "kc-office-jp-office",
+     "livekitRoomConfig": {
+      "startWithAudioMuted": true,
+      "startWithVideoMuted": false
+     },
+     "id": "092e92ea-c99e-5cff-971c-8b65960dbbb2"
+    },
+    {
+     "type": "highlight",
+     "id": "3e10520d-3f17-5e68-aef8-2b591f2a2cc8"
+    }
+   ]
+  },
+  {
+   "id": "3ea568a0-f49d-512f-aa04-bd4c171bcfea",
+   "name": "fallback-office",
+   "x": 320,
+   "y": 256,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "areaDescriptionProperties",
+     "description": "https://example.org/configure-video-link",
+     "searchable": false,
+     "id": "a48a21d7-870e-5366-9144-1675c95bc79b"
+    }
+   ]
+  },
+  {
+   "id": "e16c3a01-cbf9-4490-a468-5bed2c2005e1",
+   "name": "stamp-office",
+   "x": 160,
+   "y": 256,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "id": "4f8a59c6-abb4-4e54-bf4e-c65f0ad9257f",
+     "type": "areaDescriptionProperties",
+     "description": "Office visit || オフィス訪問",
+     "searchable": false
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ],
+ "metadata": {
+  "name": "Informant office (Japanese modern)",
+  "description": "Template: personal office for one informant. Desk, guest table for three with a board, plain video spot, claimable personal area.",
+  "copyright": "Map: CC-BY-SA 3.0. Art: LimeZu via WorkAdventure (see LICENSE.assets)."
+ }
+}

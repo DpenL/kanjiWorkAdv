@@ -1,0 +1,419 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./jp-specimen.tmj",
+ "entities": {
+  "5aeb31a0-ca05-5151-9a0e-97fc7b4617db": {
+   "prefabRef": {
+    "id": "KC Japanese:Tokonoma Alcove:#E0DDD0:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 32,
+   "y": 32,
+   "properties": [],
+   "id": "5aeb31a0-ca05-5151-9a0e-97fc7b4617db"
+  },
+  "7f2f9cb3-c5d5-5831-8710-35f678f99170": {
+   "prefabRef": {
+    "id": "KC Japanese:Enso Scroll:#566279:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 38,
+   "y": 32,
+   "properties": [],
+   "id": "7f2f9cb3-c5d5-5831-8710-35f678f99170"
+  },
+  "f4b7981b-96e1-5dd6-9f78-48b17378d6fd": {
+   "prefabRef": {
+    "id": "KC Japanese:Sakura Ikebana:#EEA5B8:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 62,
+   "y": 32,
+   "properties": [],
+   "id": "f4b7981b-96e1-5dd6-9f78-48b17378d6fd"
+  },
+  "b77668cd-20ed-5548-9961-3a34d39482bd": {
+   "prefabRef": {
+    "id": "KC Japanese:Shoji Wall:#F8F8F8:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 96,
+   "y": 32,
+   "properties": [],
+   "id": "b77668cd-20ed-5548-9961-3a34d39482bd"
+  },
+  "c37f014f-bd14-5163-88e8-1e7cfa967bbd": {
+   "prefabRef": {
+    "id": "KC Japanese:Shoji Wall:#F8F8F8:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 160,
+   "y": 32,
+   "properties": [],
+   "id": "c37f014f-bd14-5163-88e8-1e7cfa967bbd"
+  },
+  "ddf5f966-0ba4-55bf-90d6-8376e605057b": {
+   "prefabRef": {
+    "id": "KC Japanese:Hashira Post:#D0BE9C:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 224,
+   "y": 32,
+   "properties": [],
+   "id": "ddf5f966-0ba4-55bf-90d6-8376e605057b"
+  },
+  "57101404-4b78-5fbf-96e7-59723e91be0b": {
+   "prefabRef": {
+    "id": "KC Japanese:Kanban Sign:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 228,
+   "y": 32,
+   "properties": [],
+   "id": "57101404-4b78-5fbf-96e7-59723e91be0b"
+  },
+  "c0e40883-9c62-5f9f-8a73-cbfd16ba27bc": {
+   "prefabRef": {
+    "id": "KC Japanese:Bamboo Planter:#74B453:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 288,
+   "y": 32,
+   "properties": [],
+   "id": "c0e40883-9c62-5f9f-8a73-cbfd16ba27bc"
+  },
+  "76e7b011-ad3e-568f-acda-0be26c5ed653": {
+   "prefabRef": {
+    "id": "KC Japanese:Noren Doorway:#416095:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 320,
+   "y": 32,
+   "properties": [],
+   "id": "76e7b011-ad3e-568f-acda-0be26c5ed653"
+  },
+  "12238cbb-f6e8-5929-8e62-5a7377e68990": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Sitting Cushion:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 48,
+   "y": 100,
+   "properties": [],
+   "id": "12238cbb-f6e8-5929-8e62-5a7377e68990"
+  },
+  "875a8fe0-e11f-52b1-a92a-a60e8b4a0cc0": {
+   "prefabRef": {
+    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 384,
+   "y": 64,
+   "properties": [],
+   "id": "875a8fe0-e11f-52b1-a92a-a60e8b4a0cc0"
+  },
+  "91f38414-ee36-5c22-ac12-792800031ead": {
+   "prefabRef": {
+    "id": "KC Japanese:Andon Lamp:#FFE57B:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 32,
+   "y": 256,
+   "properties": [],
+   "id": "91f38414-ee36-5c22-ac12-792800031ead"
+  },
+  "bd869022-7ca1-5834-8cd2-60b07df85ff7": {
+   "prefabRef": {
+    "id": "KC Japanese:Zataku Long Table:#B06D4A:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 128,
+   "y": 128,
+   "properties": [],
+   "id": "bd869022-7ca1-5834-8cd2-60b07df85ff7"
+  },
+  "e3c6d345-e5ae-5015-ad18-18e68ae098fa": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 136,
+   "y": 84,
+   "properties": [],
+   "id": "e3c6d345-e5ae-5015-ad18-18e68ae098fa"
+  },
+  "5db53c00-48f3-5125-a4b1-c4f087c4521d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 136,
+   "y": 147,
+   "properties": [],
+   "id": "5db53c00-48f3-5125-a4b1-c4f087c4521d"
+  },
+  "db052158-ab14-59fe-a9b5-5614d40f8395": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 176,
+   "y": 84,
+   "properties": [],
+   "id": "db052158-ab14-59fe-a9b5-5614d40f8395"
+  },
+  "6ef11aea-d494-55c7-ae60-a9faf3aa26d3": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 176,
+   "y": 147,
+   "properties": [],
+   "id": "6ef11aea-d494-55c7-ae60-a9faf3aa26d3"
+  },
+  "dab4cb28-72b4-5fd7-bf8c-6ec7e9f2ed45": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 216,
+   "y": 84,
+   "properties": [],
+   "id": "dab4cb28-72b4-5fd7-bf8c-6ec7e9f2ed45"
+  },
+  "3ebaec66-940c-5dcb-bbaa-2acc745fdc54": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 216,
+   "y": 147,
+   "properties": [],
+   "id": "3ebaec66-940c-5dcb-bbaa-2acc745fdc54"
+  },
+  "d6f75426-b389-5d08-9f71-f5a06f213098": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 96,
+   "y": 111,
+   "properties": [],
+   "id": "d6f75426-b389-5d08-9f71-f5a06f213098"
+  },
+  "f94e5cb0-1ca8-5344-94b4-05a8991a627f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 256,
+   "y": 128,
+   "properties": [],
+   "id": "f94e5cb0-1ca8-5344-94b4-05a8991a627f"
+  },
+  "db436f1b-ac02-57d3-88d2-65fa92dfe92a": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 288,
+   "y": 128,
+   "properties": [],
+   "id": "db436f1b-ac02-57d3-88d2-65fa92dfe92a"
+  },
+  "2bba3025-1e16-5b22-aaf8-1f5ca111c224": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Slipper:#6C6E85:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 192,
+   "y": 245,
+   "properties": [],
+   "id": "2bba3025-1e16-5b22-aaf8-1f5ca111c224"
+  },
+  "92c6392d-5093-5b30-a62e-43c9d8b9fb54": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Slipper:#AB9078:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 245,
+   "properties": [],
+   "id": "92c6392d-5093-5b30-a62e-43c9d8b9fb54"
+  },
+  "a668bb17-84b0-5301-ae12-807c8f740c79": {
+   "prefabRef": {
+    "id": "KC Japanese:Getabako Shoe Cabinet:#E0D0B2:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 256,
+   "y": 256,
+   "properties": [],
+   "id": "a668bb17-84b0-5301-ae12-807c8f740c79"
+  },
+  "c393e56b-891b-57a2-acf4-0e5f2bbf48da": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bonsai Potted Plant:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 272,
+   "y": 225,
+   "properties": [],
+   "id": "c393e56b-891b-57a2-acf4-0e5f2bbf48da"
+  },
+  "13ed292a-1a6e-5090-8767-0f80c8f26706": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Tea Table:#B06D4A:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 64,
+   "y": 224,
+   "properties": [],
+   "id": "13ed292a-1a6e-5090-8767-0f80c8f26706"
+  },
+  "3ae252f8-5d08-5243-b2a6-347c5a989f93": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 40,
+   "y": 209,
+   "properties": [],
+   "id": "3ae252f8-5d08-5243-b2a6-347c5a989f93"
+  },
+  "5fe8ef95-d7e5-5d80-88fb-548bc19bbbe2": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Japanese Chair:#B48F54:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 122,
+   "y": 226,
+   "properties": [],
+   "id": "5fe8ef95-d7e5-5d80-88fb-548bc19bbbe2"
+  },
+  "9b360774-4c78-5ee3-86c3-5ad9d64524b8": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 384,
+   "y": 224,
+   "properties": [],
+   "id": "9b360774-4c78-5ee3-86c3-5ad9d64524b8"
+  }
+ },
+ "areas": [
+  {
+   "id": "be215d1d-24d2-5e00-a6d1-1e5564cfef77",
+   "name": "arrival",
+   "x": 192,
+   "y": 288,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "start",
+     "isDefault": true,
+     "id": "734d47f7-ce10-5b13-9dff-9fa6cc647a96"
+    }
+   ]
+  },
+  {
+   "id": "3ead9cc4-bf80-5ec4-a9fe-3432f4f6388d",
+   "name": "exit-lobby",
+   "x": 192,
+   "y": 320,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "exit",
+     "url": "../lobby/lobby.wam",
+     "areaName": "",
+     "id": "f4c1e9ee-5db9-5e4a-963d-712b532c061e"
+    }
+   ]
+  },
+  {
+   "id": "adb038f4-7fcc-50a6-a0d1-d5fd438a5e47",
+   "name": "exit-cafe",
+   "x": 320,
+   "y": 64,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "properties": [
+    {
+     "type": "exit",
+     "url": "../cafe/cafe.wam",
+     "areaName": "",
+     "id": "0a3e65a5-2d95-5c60-a59c-d757b4d42757"
+    }
+   ]
+  },
+  {
+   "id": "bbc3117e-d871-5702-93cd-a9c46882d6a4",
+   "name": "meet-table",
+   "x": 96,
+   "y": 96,
+   "width": 192,
+   "height": 96,
+   "visible": true,
+   "properties": [
+    {
+     "type": "jitsiRoomProperty",
+     "roomName": "kc-jp-specimen-table",
+     "closable": true,
+     "jitsiRoomConfig": {},
+     "hideButtonLabel": true,
+     "id": "a96cda9b-038d-579c-8870-3ed82967e5e2"
+    }
+   ]
+  },
+  {
+   "id": "55192357-d843-5c46-8104-a36b617f7df8",
+   "name": "fallback-table",
+   "x": 288,
+   "y": 160,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": []
+  },
+  {
+   "id": "1ff41fa9-58e7-578e-a1fa-363d265efafc",
+   "name": "quiet",
+   "x": 32,
+   "y": 96,
+   "width": 64,
+   "height": 64,
+   "visible": true,
+   "properties": [
+    {
+     "type": "silent",
+     "hideButtonLabel": true,
+     "id": "83c4f047-0717-58c6-9a47-361ef9766ac2"
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ],
+ "metadata": {
+  "name": "Japanese modern specimen",
+  "description": "Style specimen for the Japanese skins.",
+  "copyright": "CC-BY-SA 3.0 map; assets see docs/ART-JP.md"
+ },
+ "settings": {}
+}

@@ -1,0 +1,999 @@
+{
+ "collectionName": "KC Japanese",
+ "pieces": {
+  "shoji_wall": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 12,
+    "row": 7,
+    "w": 2,
+    "h": 2,
+    "first_id": 124
+   },
+   "entity_id": "KC Japanese:Shoji Wall:#F8F8F8:Down",
+   "image": "entities/shoji_wall.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "shoji_wall_koshi": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 14,
+    "row": 7,
+    "w": 2,
+    "h": 2,
+    "first_id": 126
+   },
+   "entity_id": "KC Japanese:Shoji Wall:#D0BE9C:Down",
+   "image": "entities/shoji_wall_koshi.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "fusuma_wall": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 0,
+    "row": 7,
+    "w": 2,
+    "h": 2,
+    "first_id": 112
+   },
+   "entity_id": "KC Japanese:Fusuma Wall:#EEE1C9:Down",
+   "image": "entities/fusuma_wall.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "fusuma_wall_painted": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 2,
+    "row": 7,
+    "w": 2,
+    "h": 2,
+    "first_id": 114
+   },
+   "entity_id": "KC Japanese:Fusuma Wall:#B8ADA2:Down",
+   "image": "entities/fusuma_wall_painted.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "noren_doorway": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 8,
+    "row": 7,
+    "w": 2,
+    "h": 2,
+    "first_id": 120
+   },
+   "entity_id": "KC Japanese:Noren Doorway:#416095:Down",
+   "image": "entities/noren_doorway.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "noren_doorway_kakishibu": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 10,
+    "row": 7,
+    "w": 2,
+    "h": 2,
+    "first_id": 122
+   },
+   "entity_id": "KC Japanese:Noren Doorway:#9B6151:Down",
+   "image": "entities/noren_doorway_kakishibu.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "tokonoma": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 0,
+    "row": 9,
+    "w": 2,
+    "h": 2,
+    "first_id": 144
+   },
+   "entity_id": "KC Japanese:Tokonoma Alcove:#E0DDD0:Down",
+   "image": "entities/tokonoma.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "kakejiku_enso": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 10,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 154
+   },
+   "entity_id": "KC Japanese:Enso Scroll:#566279:Down",
+   "image": "entities/kakejiku_enso.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "kanban_h": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 6,
+    "row": 7,
+    "w": 2,
+    "h": 2,
+    "first_id": 118
+   },
+   "entity_id": "KC Japanese:Kanban Sign:#D9A16A:Down",
+   "image": "entities/kanban_h.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "hashira_end": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 8,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 152
+   },
+   "entity_id": "KC Japanese:Hashira Post:#D0BE9C:Down",
+   "image": "entities/hashira_end.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "standing_kanban": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 11,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 155
+   },
+   "entity_id": "KC Japanese:Standing Kanban:#D9A16A:Down",
+   "image": "entities/standing_kanban.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "standing_kanban_video": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 12,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 156
+   },
+   "entity_id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+   "image": "entities/standing_kanban_video.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "ikebana_sakura": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 9,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 153
+   },
+   "entity_id": "KC Japanese:Sakura Ikebana:#EEA5B8:Down",
+   "image": "entities/ikebana_sakura.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "andon": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 5,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 149
+   },
+   "entity_id": "KC Japanese:Andon Lamp:#FFE57B:Down",
+   "image": "entities/andon.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "akari_lamp": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 4,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 148
+   },
+   "entity_id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
+   "image": "entities/akari_lamp.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "chochin_red": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 6,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 150
+   },
+   "entity_id": "KC Japanese:Chochin Lantern:#E63F38:Down",
+   "image": "entities/chochin_red.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "chochin_white": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 7,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 151
+   },
+   "entity_id": "KC Japanese:Chochin Lantern:#F2EFE4:Down",
+   "image": "entities/chochin_white.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "toro_lantern": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 13,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 157
+   },
+   "entity_id": "KC Japanese:Stone Lantern:#C3BAAF:Down",
+   "image": "entities/toro_lantern.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "toro_lantern_unlit": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 14,
+    "row": 9,
+    "w": 1,
+    "h": 2,
+    "first_id": 158
+   },
+   "entity_id": "KC Japanese:Stone Lantern:#A29087:Down",
+   "image": "entities/toro_lantern_unlit.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "bamboo_planter": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 4,
+    "row": 3,
+    "w": 1,
+    "h": 3,
+    "first_id": 52
+   },
+   "entity_id": "KC Japanese:Bamboo Planter:#74B453:Down",
+   "image": "entities/bamboo_planter.png",
+   "size": [
+    32,
+    96
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  "bamboo_fence": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 13,
+    "row": 3,
+    "w": 2,
+    "h": 2,
+    "first_id": 61
+   },
+   "entity_id": "KC Japanese:Bamboo Fence:#C8C27E:Down",
+   "image": "entities/bamboo_fence.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "tsukubai": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 2,
+    "row": 9,
+    "w": 2,
+    "h": 2,
+    "first_id": 146
+   },
+   "entity_id": "KC Japanese:Tsukubai Basin:#6FA0BC:Down",
+   "image": "entities/tsukubai.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "zataku_charcoal": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 5,
+    "row": 3,
+    "w": 4,
+    "h": 2,
+    "first_id": 53
+   },
+   "entity_id": "KC Japanese:Zataku Long Table:#676980:Down",
+   "image": "entities/zataku_charcoal.png",
+   "size": [
+    128,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -64,
+   "collisionGrid": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "zataku_warm": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 9,
+    "row": 3,
+    "w": 4,
+    "h": 2,
+    "first_id": 57
+   },
+   "entity_id": "KC Japanese:Zataku Long Table:#B06D4A:Down",
+   "image": "entities/zataku_warm.png",
+   "size": [
+    128,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -64,
+   "collisionGrid": [
+    [
+     1,
+     1,
+     1,
+     1
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ]
+   ]
+  },
+  "torii": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 0,
+    "row": 3,
+    "w": 4,
+    "h": 4,
+    "first_id": 48
+   },
+   "entity_id": "KC Japanese:Torii Gate:#E63F38:Down",
+   "image": "entities/torii.png",
+   "size": [
+    128,
+    128
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     1,
+     0,
+     0,
+     1
+    ]
+   ]
+  },
+  "getabako": {
+   "tiles": {
+    "tileset": "kc-jp",
+    "col": 4,
+    "row": 7,
+    "w": 2,
+    "h": 2,
+    "first_id": 116
+   },
+   "entity_id": "KC Japanese:Getabako Shoe Cabinet:#E0D0B2:Down",
+   "image": "entities/getabako.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own",
+   "placement": "standing",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  "sakura_tree": {
+   "tiles": {
+    "tileset": "kc-jp-derived",
+    "col": 6,
+    "row": 1,
+    "w": 6,
+    "h": 5,
+    "first_id": 22
+   },
+   "entity_id": "KC Japanese:Sakura Tree:#EEA5B8:Down",
+   "image": "entities/sakura_tree.png",
+   "size": [
+    192,
+    160
+   ],
+   "licence": "derived",
+   "placement": "standing",
+   "depthOffset": -32,
+   "collisionGrid": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0
+    ]
+   ]
+  },
+  "momiji_tree": {
+   "tiles": {
+    "tileset": "kc-jp-derived",
+    "col": 0,
+    "row": 1,
+    "w": 6,
+    "h": 5,
+    "first_id": 16
+   },
+   "entity_id": "KC Japanese:Momiji Tree:#E63F38:Down",
+   "image": "entities/momiji_tree.png",
+   "size": [
+    192,
+    160
+   ],
+   "licence": "derived",
+   "placement": "standing",
+   "depthOffset": -32,
+   "collisionGrid": [
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     0,
+     0,
+     0,
+     0
+    ],
+    [
+     0,
+     0,
+     1,
+     1,
+     1,
+     0
+    ]
+   ]
+  },
+  "tatami_h_aged": {
+   "entity_id": "KC Japanese:Tatami Mat:#D0BE9C:Down",
+   "image": "entities/tatami_h_aged.png",
+   "size": [
+    64,
+    32
+   ],
+   "licence": "own",
+   "placement": "floor",
+   "depthOffset": -32,
+   "collisionGrid": null
+  },
+  "tatami_v_aged": {
+   "entity_id": "KC Japanese:Tatami Mat:#D0BE9C:Left",
+   "image": "entities/tatami_v_aged.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "floor",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "tatami_h_fresh": {
+   "entity_id": "KC Japanese:Tatami Mat:#C8C27E:Down",
+   "image": "entities/tatami_h_fresh.png",
+   "size": [
+    64,
+    32
+   ],
+   "licence": "own",
+   "placement": "floor",
+   "depthOffset": -32,
+   "collisionGrid": null
+  },
+  "tatami_v_fresh": {
+   "entity_id": "KC Japanese:Tatami Mat:#C8C27E:Left",
+   "image": "entities/tatami_v_fresh.png",
+   "size": [
+    32,
+    64
+   ],
+   "licence": "own",
+   "placement": "floor",
+   "depthOffset": -64,
+   "collisionGrid": null
+  },
+  "kanban_h_kanji": {
+   "entity_id": "KC Japanese:Kanban Sign:#3A3A50:Down",
+   "image": "entities/kanban_h_kanji.png",
+   "size": [
+    64,
+    64
+   ],
+   "licence": "own (+ 2 rendered Unifont JP glyphs: GPL-2+, upstream also OFL-1.1)",
+   "placement": "wall",
+   "depthOffset": -64,
+   "collisionGrid": null
+  }
+ },
+ "tiles": {
+  "tatami_aged_H_L": {
+   "tileset": "kc-jp",
+   "id": 0
+  },
+  "tatami_aged_H_R": {
+   "tileset": "kc-jp",
+   "id": 1
+  },
+  "tatami_aged_V_T": {
+   "tileset": "kc-jp",
+   "id": 2
+  },
+  "tatami_aged_V_B": {
+   "tileset": "kc-jp",
+   "id": 3
+  },
+  "tatami_aged_H_L_shT": {
+   "tileset": "kc-jp",
+   "id": 4
+  },
+  "tatami_aged_H_R_shT": {
+   "tileset": "kc-jp",
+   "id": 5
+  },
+  "tatami_aged_V_T_shT": {
+   "tileset": "kc-jp",
+   "id": 6
+  },
+  "tatami_aged_H_L_shL": {
+   "tileset": "kc-jp",
+   "id": 7
+  },
+  "tatami_aged_V_T_shL": {
+   "tileset": "kc-jp",
+   "id": 8
+  },
+  "tatami_aged_V_B_shL": {
+   "tileset": "kc-jp",
+   "id": 9
+  },
+  "tatami_aged_H_L_shTL": {
+   "tileset": "kc-jp",
+   "id": 10
+  },
+  "tatami_aged_V_T_shTL": {
+   "tileset": "kc-jp",
+   "id": 11
+  },
+  "tatami_fresh_H_L": {
+   "tileset": "kc-jp",
+   "id": 12
+  },
+  "tatami_fresh_H_R": {
+   "tileset": "kc-jp",
+   "id": 13
+  },
+  "tatami_fresh_V_T": {
+   "tileset": "kc-jp",
+   "id": 14
+  },
+  "tatami_fresh_V_B": {
+   "tileset": "kc-jp",
+   "id": 15
+  },
+  "tatami_fresh_H_L_shT": {
+   "tileset": "kc-jp",
+   "id": 16
+  },
+  "tatami_fresh_H_R_shT": {
+   "tileset": "kc-jp",
+   "id": 17
+  },
+  "tatami_fresh_V_T_shT": {
+   "tileset": "kc-jp",
+   "id": 18
+  },
+  "tatami_fresh_H_L_shL": {
+   "tileset": "kc-jp",
+   "id": 19
+  },
+  "tatami_fresh_V_T_shL": {
+   "tileset": "kc-jp",
+   "id": 20
+  },
+  "tatami_fresh_V_B_shL": {
+   "tileset": "kc-jp",
+   "id": 21
+  },
+  "tatami_fresh_H_L_shTL": {
+   "tileset": "kc-jp",
+   "id": 22
+  },
+  "tatami_fresh_V_T_shTL": {
+   "tileset": "kc-jp",
+   "id": 23
+  },
+  "cap_T": {
+   "tileset": "kc-jp",
+   "id": 24
+  },
+  "cap_TL": {
+   "tileset": "kc-jp",
+   "id": 25
+  },
+  "cap_TR": {
+   "tileset": "kc-jp",
+   "id": 26
+  },
+  "cap_L_face": {
+   "tileset": "kc-jp",
+   "id": 27
+  },
+  "cap_R_face": {
+   "tileset": "kc-jp",
+   "id": 28
+  },
+  "cap_LR": {
+   "tileset": "kc-jp",
+   "id": 29
+  },
+  "cap_BL": {
+   "tileset": "kc-jp",
+   "id": 30
+  },
+  "cap_BR": {
+   "tileset": "kc-jp",
+   "id": 31
+  },
+  "cap_TB": {
+   "tileset": "kc-jp",
+   "id": 32
+  },
+  "cap_TB_endR": {
+   "tileset": "kc-jp",
+   "id": 33
+  },
+  "cap_TB_endL": {
+   "tileset": "kc-jp",
+   "id": 34
+  },
+  "genkan_step": {
+   "tileset": "kc-jp-derived",
+   "id": 0
+  },
+  "genkan_step_L": {
+   "tileset": "kc-jp-derived",
+   "id": 1
+  },
+  "genkan_step_R": {
+   "tileset": "kc-jp-derived",
+   "id": 2
+  },
+  "genkan_stone_L": {
+   "tileset": "kc-jp-derived",
+   "id": 3
+  },
+  "genkan_stone_R": {
+   "tileset": "kc-jp-derived",
+   "id": 4
+  }
+ }
+}

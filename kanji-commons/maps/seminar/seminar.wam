@@ -1,0 +1,871 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./seminar.tmj",
+ "metadata": {
+  "name": "Seminar room / セミナー室",
+  "description": "Talks, workshops and seminars for 10-20 people: stage with screen, 24 audience seats, two breakout tables and a board wall.",
+  "copyright": "Map: Kanji Commons. Tiles and entities: LimeZu (Modern Interiors/Office), WorkAdventure resources license, see LICENSE.assets."
+ },
+ "entities": {
+  "74e22e7f-c469-549c-bbe2-efc8ebbca4b8": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Screen Projector (Close):#D8D0E0:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 384,
+   "y": -10,
+   "properties": []
+  },
+  "50ed0438-556b-5917-ae44-199c83ec78b3": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Screen Projector (Close):#D8D0E0:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 512,
+   "y": -10,
+   "properties": []
+  },
+  "b5fd51f3-4312-57dc-9f02-98630f7b913c": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Arena 320x96:#f2cf8d:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 320,
+   "y": 64,
+   "properties": []
+  },
+  "165277ed-4217-5579-9c00-ddaf34842aca": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Speaker Big:#6C6E85:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 288,
+   "y": 64,
+   "properties": []
+  },
+  "c116f03d-f21f-5318-9b78-c7a0464e945c": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Speaker Big:#6C6E85:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 640,
+   "y": 64,
+   "properties": []
+  },
+  "db175f29-5941-555a-ba56-9004c007b8bd": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Whiteboard:#4D9CD6:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 128,
+   "y": -1,
+   "properties": []
+  },
+  "0bd551e5-b5b8-599d-88c2-937f9d172a76": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Wall Pinboard Small:#C78C59:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 192,
+   "y": 3,
+   "properties": []
+  },
+  "9df8b47d-a0db-52db-9452-d44b0d8d3b32": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wooden Easel Stand Empty:#C6BDD5:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 64,
+   "properties": []
+  },
+  "d1d735d6-72a7-56cc-a816-2b948437e8e0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Pachira Aquatica Potted Plant Big:#000000:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 64,
+   "properties": []
+  },
+  "47d22b2b-f918-5d68-bd16-e15ffce8bf97": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wall Clock:#E0B870:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 800,
+   "y": 9,
+   "properties": []
+  },
+  "41957f88-2d53-5fd2-8e1a-b841ee0a6c6a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Coffee Machine On Table:#CA8854:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 704,
+   "y": 32,
+   "properties": []
+  },
+  "c8d02565-b015-59c1-a4f0-54079dcb57b9": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Water Cooler:#6C6E85:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 768,
+   "y": 64,
+   "properties": []
+  },
+  "b526de2a-0806-5ef0-85f4-3399a9562156": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Strelitzia (big):#5D994C:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 864,
+   "y": 64,
+   "properties": []
+  },
+  "023eafc1-ef31-508d-9305-cb784b474f08": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 320,
+   "y": 192,
+   "properties": []
+  },
+  "feee0ee3-6919-5a7e-b087-4eff33de96c4": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 192,
+   "properties": []
+  },
+  "b9986ea8-25f9-5495-bac8-3fcff993a042": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 384,
+   "y": 192,
+   "properties": []
+  },
+  "2f471dfa-ee2a-535b-8d88-785469f1eb4a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 416,
+   "y": 192,
+   "properties": []
+  },
+  "2196dc2f-7f8c-5a07-b4fb-f6c515339888": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 512,
+   "y": 192,
+   "properties": []
+  },
+  "10eb32f3-4fbd-52a9-bf2e-303d2a1a556e": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 192,
+   "properties": []
+  },
+  "012a4b9c-8016-54c9-8ae9-a4be8105337d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 576,
+   "y": 192,
+   "properties": []
+  },
+  "9a1e54d8-9d76-5519-a75e-64264c1a21ea": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 608,
+   "y": 192,
+   "properties": []
+  },
+  "e4f6c936-003e-5d8b-b502-615858c55a5b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 320,
+   "y": 256,
+   "properties": []
+  },
+  "679d8000-42ad-517f-b0db-6b14585904a9": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 256,
+   "properties": []
+  },
+  "a99e2195-f9e0-5e05-9e5f-565a64e27d38": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 384,
+   "y": 256,
+   "properties": []
+  },
+  "eb7d85b4-701b-5a6a-bea4-6151f260ccfc": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 416,
+   "y": 256,
+   "properties": []
+  },
+  "a82bcc20-d5cb-59c5-8545-5879165467d5": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 512,
+   "y": 256,
+   "properties": []
+  },
+  "4893dac1-2f2f-572e-98a8-1fcdec4fb299": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 256,
+   "properties": []
+  },
+  "e2e928c3-fede-5bd7-8055-2287d4e7028a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 576,
+   "y": 256,
+   "properties": []
+  },
+  "2143a46a-3f29-5da1-b386-e42deb8d4c6d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 608,
+   "y": 256,
+   "properties": []
+  },
+  "a91df72d-82cf-5fdb-9f0a-f50c643c11c9": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 320,
+   "y": 320,
+   "properties": []
+  },
+  "4a12020b-befc-58d4-836b-e17fc0922dcc": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 352,
+   "y": 320,
+   "properties": []
+  },
+  "572e1c00-5cb5-5d8e-a5be-7d257a4abb54": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 384,
+   "y": 320,
+   "properties": []
+  },
+  "7f6271eb-d7c4-5898-a286-f9937c1b27ba": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 416,
+   "y": 320,
+   "properties": []
+  },
+  "56c45800-a835-562d-80bf-7226271e334d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 512,
+   "y": 320,
+   "properties": []
+  },
+  "83ab2068-8277-5a61-a0f6-ca3a1be03a39": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 320,
+   "properties": []
+  },
+  "47235d91-b0fa-59bd-95ae-dfbe8bebac70": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 576,
+   "y": 320,
+   "properties": []
+  },
+  "e176f608-80ab-542c-bc16-43dd051da8d9": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 608,
+   "y": 320,
+   "properties": []
+  },
+  "9d0227cf-1f83-5c7b-8d5f-3c3ce43453bb": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Standing Lamp:#E0D0B2:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 163,
+   "properties": []
+  },
+  "a2f70de7-3e34-540b-9307-058dcf96debc": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Couch Medium:#D3A672:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 256,
+   "properties": []
+  },
+  "0aa91952-60e1-559d-930d-d96fabcdf667": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wooden table (round):#D7A968:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 80,
+   "y": 288,
+   "properties": []
+  },
+  "3644ca2e-c49e-52ee-9fd9-646a2de1c4a3": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Lounge chair:#ACC2CE:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 148,
+   "y": 288,
+   "properties": []
+  },
+  "9dcda655-f946-58eb-a0d8-681b18375f09": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:High Table:#E0B870:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 704,
+   "y": 224,
+   "properties": []
+  },
+  "0dc35301-86cd-5ee2-a34a-a76d086bd4a0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bar stool:#C69D62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 736,
+   "y": 192,
+   "properties": []
+  },
+  "f2bb8375-c52c-50d6-9159-79009a494bf4": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bar stool:#C69D62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 736,
+   "y": 288,
+   "properties": []
+  },
+  "b332007f-de81-5726-b7d9-41204f117b94": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bar stool:#C69D62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 768,
+   "y": 192,
+   "properties": []
+  },
+  "1a7b283c-2eaa-5b4e-8f44-d4c1c8000a2a": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bar stool:#C69D62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 768,
+   "y": 288,
+   "properties": []
+  },
+  "a3428317-1e7f-521b-9908-9f2b48a65c5c": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 896,
+   "y": 128,
+   "properties": []
+  },
+  "25a51b14-0deb-5a5e-94f2-d59d61ff5406": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 896,
+   "y": 256,
+   "properties": []
+  },
+  "6ca2c96b-6820-59b1-a6f8-20ab4676570f": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 128,
+   "y": 384,
+   "properties": []
+  },
+  "7b4e7e6f-026f-5429-bb9c-0cf454cd1d62": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 160,
+   "y": 384,
+   "properties": []
+  },
+  "5e3f704a-980e-5127-a903-ed2cc1041ecb": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Table 128x64:#dacaa9:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 96,
+   "y": 416,
+   "properties": []
+  },
+  "82dc8819-1ca9-51ba-a83d-8667ae20bb14": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 128,
+   "y": 448,
+   "properties": []
+  },
+  "1d1f6719-9558-532e-9eb5-7503b7609ad0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 160,
+   "y": 448,
+   "properties": []
+  },
+  "21808e65-08a2-555b-92ef-a45625bc4fa7": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 64,
+   "y": 416,
+   "properties": []
+  },
+  "5aee679a-25b5-51f0-be9b-91ac6d5da223": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 224,
+   "y": 416,
+   "properties": []
+  },
+  "68af57fd-8700-5ad9-9a2e-4ba3f6b1d709": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 768,
+   "y": 384,
+   "properties": []
+  },
+  "17cfc015-c48d-5287-818d-585bb6120a9d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 800,
+   "y": 384,
+   "properties": []
+  },
+  "7e0ec28f-d06f-5c5a-83ca-e5db9b945ede": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Table 128x64:#dacaa9:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 736,
+   "y": 416,
+   "properties": []
+  },
+  "041cdf5c-b592-542b-9ee0-3373d8ee8640": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 768,
+   "y": 448,
+   "properties": []
+  },
+  "3ce1e1f4-b579-58e7-9f7b-c79fd5103851": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Up",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 800,
+   "y": 448,
+   "properties": []
+  },
+  "b8ad9793-e03c-5bbe-8413-6aa302f26b97": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Right",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 704,
+   "y": 416,
+   "properties": []
+  },
+  "d4376a1d-c7a3-5883-aea5-d56c6325c801": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Conference Chair:#BAD2E0:Left",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 864,
+   "y": 416,
+   "properties": []
+  },
+  "7e6870d2-3997-5ee2-8132-c3307c70f569": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 32,
+   "y": 544,
+   "properties": []
+  },
+  "8ee3607e-598b-5ad0-aa70-124bf8b77989": {
+   "prefabRef": {
+    "id": "KC Japanese:Standing Kanban:#3A3A50:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 896,
+   "y": 544,
+   "properties": []
+  },
+  "e14a5c72-c041-59ba-82f7-ac2db9e3ab52": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 384,
+   "y": 512,
+   "properties": []
+  },
+  "5ccdfd4b-89ad-5995-a15c-ab37bca516f2": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 544,
+   "y": 512,
+   "properties": []
+  },
+  "8ffbcb59-c6e3-424e-ac85-59e090c4f0a6": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Museum Bench:#A85F46:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 192,
+   "y": 544,
+   "properties": []
+  },
+  "44e61e7f-cb98-4a4a-8875-c95d3f42a06d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Museum Bench:#A85F46:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 704,
+   "y": 544,
+   "properties": []
+  }
+ },
+ "areas": [
+  {
+   "id": "kc-seminar-stage",
+   "x": 320,
+   "y": 64,
+   "width": 320,
+   "height": 96,
+   "visible": true,
+   "name": "stage",
+   "properties": [
+    {
+     "id": "ee4ef498-97a2-5b13-9d9c-b619ce2e3a79",
+     "type": "speakerMegaphone",
+     "name": "kc-seminar-stage",
+     "chatEnabled": false
+    },
+    {
+     "id": "2f819473-a149-5dae-b843-4169d1da5656",
+     "hideButtonLabel": true,
+     "type": "focusable",
+     "zoom_margin": 1.5
+    }
+   ]
+  },
+  {
+   "id": "79a95ecd-a53c-51af-96a4-1e91b9947c10",
+   "x": 288,
+   "y": 192,
+   "width": 384,
+   "height": 224,
+   "visible": true,
+   "name": "audience",
+   "properties": [
+    {
+     "id": "be10db8b-974f-55bb-81ae-0d32f70f563b",
+     "type": "listenerMegaphone",
+     "speakerZoneName": "kc-seminar-stage",
+     "chatEnabled": false
+    }
+   ]
+  },
+  {
+   "id": "7b842902-6172-519c-9b8e-827abc925b25",
+   "x": 32,
+   "y": 384,
+   "width": 256,
+   "height": 160,
+   "visible": true,
+   "name": "meet-breakout-1",
+   "properties": [
+    {
+     "id": "90195bea-3174-505b-afa6-62b5ae613869",
+     "type": "livekitRoomProperty",
+     "roomName": "kc-seminar-breakout-1",
+     "livekitRoomConfig": {
+      "startWithAudioMuted": true,
+      "startWithVideoMuted": false
+     }
+    },
+    {
+     "id": "f2750a96-659c-5694-aad1-1ea594a20385",
+     "type": "highlight"
+    }
+   ]
+  },
+  {
+   "id": "ad561542-c56d-5f7f-9207-85351dcb1712",
+   "x": 672,
+   "y": 384,
+   "width": 256,
+   "height": 160,
+   "visible": true,
+   "name": "meet-breakout-2",
+   "properties": [
+    {
+     "id": "6c9db653-9b96-513c-b88d-8060492aee29",
+     "type": "livekitRoomProperty",
+     "roomName": "kc-seminar-breakout-2",
+     "livekitRoomConfig": {
+      "startWithAudioMuted": true,
+      "startWithVideoMuted": false
+     }
+    },
+    {
+     "id": "e4da94bf-4d90-5a18-a1be-4a5a202dcfee",
+     "type": "highlight"
+    }
+   ]
+  },
+  {
+   "id": "6f08bfab-ad92-5165-b246-663475d8f499",
+   "x": 32,
+   "y": 544,
+   "width": 96,
+   "height": 64,
+   "visible": true,
+   "name": "fallback-breakout-1",
+   "properties": [
+    {
+     "id": "48e95413-f2a7-565f-a556-ca9167b8f38a",
+     "type": "areaDescriptionProperties",
+     "description": "https://example.org/configure-video-link",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "96890663-5be2-5517-b678-8926de0e5380",
+   "x": 832,
+   "y": 544,
+   "width": 96,
+   "height": 64,
+   "visible": true,
+   "name": "fallback-breakout-2",
+   "properties": [
+    {
+     "id": "351a74ac-d933-58e2-9fef-030044047cce",
+     "type": "areaDescriptionProperties",
+     "description": "https://example.org/configure-video-link",
+     "searchable": false
+    }
+   ]
+  },
+  {
+   "id": "5c37cabd-371e-591a-b756-404fb0490894",
+   "x": 96,
+   "y": 64,
+   "width": 160,
+   "height": 64,
+   "visible": true,
+   "name": "board-seminar",
+   "properties": [
+    {
+     "id": "785446f6-4f73-5922-9984-dfc66a2f004a",
+     "type": "openWebsite",
+     "link": "https://example.org/configure-board",
+     "newTab": true,
+     "trigger": "onaction",
+     "closable": true
+    }
+   ]
+  },
+  {
+   "id": "bf78301d-10ba-56a6-9742-0963b5077619",
+   "x": 416,
+   "y": 544,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "name": "arrival",
+   "properties": [
+    {
+     "id": "8a37d6ce-b68e-5e26-862e-fc9427fc7020",
+     "type": "start",
+     "isDefault": true
+    }
+   ]
+  },
+  {
+   "id": "3d3fd1dc-73b8-5615-83c5-6259b31a5fcd",
+   "x": 416,
+   "y": 544,
+   "width": 128,
+   "height": 64,
+   "visible": true,
+   "name": "door-sign",
+   "properties": [
+    {
+     "id": "1922dbb3-8b4e-5b39-8824-9f1a123e0a76",
+     "type": "tooltipPropertyData",
+     "content": "Seminar room · セミナー室",
+     "duration": 4
+    }
+   ]
+  },
+  {
+   "id": "c15a75c1-7b4a-5af3-a2c5-6a4ab96fbcc5",
+   "x": 448,
+   "y": 608,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "exit-lobby",
+   "properties": [
+    {
+     "id": "210f152b-8312-546a-9351-8ee738df2382",
+     "type": "exit",
+     "url": "../lobby/lobby.wam",
+     "areaName": "from-seminar"
+    }
+   ]
+  },
+  {
+   "id": "f9b2f651-00b7-5255-af97-c0900187296b",
+   "x": 288,
+   "y": 512,
+   "width": 384,
+   "height": 32,
+   "visible": true,
+   "name": "stamp-seminar",
+   "properties": [
+    {
+     "id": "65bddcba-cb8c-5cb8-a69b-82981314e672",
+     "type": "areaDescriptionProperties",
+     "description": "Seminar room || セミナー室",
+     "searchable": false
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://REPLACE-WITH-MAP-STORAGE-HOST/REPLACE-WITH-UPLOAD-DIR/kc-jp-entities/collection.json",
+   "type": "file"
+  }
+ ]
+}

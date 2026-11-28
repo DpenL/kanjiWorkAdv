@@ -1,0 +1,256 @@
+{
+ "version": "2.0.0",
+ "mapUrl": "./meeting.tmj",
+ "metadata": {
+  "name": "Kit test - meeting room",
+  "description": "12x10 meeting room built with tools/kckit.py",
+  "copyright": "Map: Kanji Commons. Tiles and entities: LimeZu (Modern Interiors/Office), WorkAdventure resources license, see LICENSE.assets."
+ },
+ "entities": {
+  "6e9b372e-1e8b-5e02-845b-4dc10e7ac20d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Whiteboard:#D8D2DE:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 160,
+   "y": -1,
+   "properties": []
+  },
+  "ce7fda18-4274-513c-989a-10b6660f2282": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Potted ficus:#568D61:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 96,
+   "y": 20,
+   "properties": []
+  },
+  "43bc423e-6e96-587c-801e-d2e28eaa8c02": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Potted ficus:#568D61:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 256,
+   "y": 20,
+   "properties": []
+  },
+  "c3b65d94-d055-59bc-8250-a971fc9f8a8d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Table 224x96:#dacaa9:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 80,
+   "y": 128,
+   "properties": []
+  },
+  "bed1d422-69a2-5cec-a07b-f6e826c1993e": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 88,
+   "y": 112,
+   "properties": []
+  },
+  "fde7e3ba-a57e-5802-9ebb-71791e698b06": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 144,
+   "y": 112,
+   "properties": []
+  },
+  "e490af3b-0386-5be4-a6fc-0727802e7d7b": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 198,
+   "y": 112,
+   "properties": []
+  },
+  "82c31a32-d7ec-5b32-b7f1-457387b1e1b1": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 254,
+   "y": 112,
+   "properties": []
+  },
+  "1be05223-7dc4-5127-b6d9-965508aa476d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Up",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 86,
+   "y": 214,
+   "properties": []
+  },
+  "e03597af-4050-5603-8456-f05cc0821259": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Up",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 142,
+   "y": 214,
+   "properties": []
+  },
+  "68fbf2f2-1469-55ab-8f08-b9b7efa7225d": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Up",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 196,
+   "y": 214,
+   "properties": []
+  },
+  "6c8eab39-236e-57a9-aab7-eeda2b91e6d0": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Up",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 252,
+   "y": 214,
+   "properties": []
+  },
+  "edf69fd0-3d5c-5e6b-ab24-03a26b461e03": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Right",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 42,
+   "y": 158,
+   "properties": []
+  },
+  "fc6de6e1-424a-50c2-9154-e854f7f8fdbe": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Conference Chair:#cde8f0:Left",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 304,
+   "y": 159,
+   "properties": []
+  },
+  "c8d64fc4-f3e5-573c-aebf-156ef897c813": {
+   "prefabRef": {
+    "id": "LimeZu Modern Office:Water dispenser:#66677C:Down",
+    "collectionName": "LimeZu Modern Office"
+   },
+   "x": 320,
+   "y": 20,
+   "properties": []
+  },
+  "c0a28c64-93db-5762-8b29-6f18648dad03": {
+   "prefabRef": {
+    "id": "LimeZu Modern Interior:Wall Clock (Rectangular):#A4BBD5:Down",
+    "collectionName": "LimeZu Modern Interior"
+   },
+   "x": 32,
+   "y": 18,
+   "properties": []
+  }
+ },
+ "areas": [
+  {
+   "id": "f8ee6ae1-933e-57ba-b4ff-ff7f8104b79c",
+   "x": 160,
+   "y": 256,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "arrival",
+   "properties": [
+    {
+     "id": "ffd4303a-82da-46b8-9ab4-4edfdd635453",
+     "type": "start",
+     "isDefault": true
+    }
+   ]
+  },
+  {
+   "id": "531a521a-1545-548b-9896-e49f582a0941",
+   "x": 32,
+   "y": 96,
+   "width": 320,
+   "height": 160,
+   "visible": true,
+   "name": "meet-table",
+   "properties": [
+    {
+     "id": "88fd5563-8308-44d0-9a5d-519f1de526ae",
+     "type": "jitsiRoomProperty",
+     "closable": true,
+     "jitsiRoomConfig": {},
+     "hideButtonLabel": true,
+     "roomName": "kc-kit-meeting-table"
+    }
+   ]
+  },
+  {
+   "id": "b3b617cb-9c84-51c2-b777-1973f461b842",
+   "x": 32,
+   "y": 256,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "fallback-table",
+   "properties": []
+  },
+  {
+   "id": "032e2235-d634-51cc-beee-779cfe4a59ec",
+   "x": 160,
+   "y": 64,
+   "width": 64,
+   "height": 32,
+   "visible": true,
+   "name": "board-main",
+   "properties": [
+    {
+     "id": "715e116b-1333-4096-852d-d59ef97e2a7d",
+     "type": "openWebsite",
+     "closable": true,
+     "link": "https://example.org/configure-board",
+     "newTab": false,
+     "hideButtonLabel": true,
+     "trigger": "onaction"
+    }
+   ]
+  }
+ ],
+ "entityCollections": [
+  {
+   "url": "https://play.workadventu.re/collections/FurnitureCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://play.workadventu.re/collections/OfficeCollection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Exterior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Interior.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu.workadventu.re/LimeZu_Modern_Office.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-office/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-interior/collection.json",
+   "type": "file"
+  },
+  {
+   "url": "https://limezu-entities-julio.workadventu.re/modern-exterior/collection.json",
+   "type": "file"
+  }
+ ]
+}

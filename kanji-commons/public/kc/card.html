@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My card</title>
+<style>
+  :root {
+    --paper: #F6F3EC;
+    --paper-2: #EDE8DC;
+    --ink: #1B1D22;
+    --ink-2: #5B5F69;
+    --rule: #D9D2C3;
+    --shu: #B8342A;
+    --shu-soft: rgba(184, 52, 42, 0.10);
+    --ok: #2F6B4F;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; background: var(--paper); color: var(--ink); }
+  body {
+    font: 15px/1.5 system-ui, -apple-system, "Segoe UI", "Hiragino Sans", "Noto Sans JP", "Yu Gothic UI", sans-serif;
+    padding: 28px 24px 32px;
+  }
+  .eyebrow {
+    font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 6px;
+  }
+  h1 { font-size: 22px; line-height: 1.25; margin: 0 0 4px; font-weight: 650; }
+  .sub { color: var(--ink-2); margin: 0 0 22px; font-size: 14px; }
+  .practice {
+    display: flex; flex-direction: column; gap: 10px;
+    padding: 14px 16px; border: 1px solid var(--rule); border-radius: 10px; background: #FBFAF6; margin-bottom: 24px;
+  }
+  .bar { width: 100%; height: 8px; background: var(--paper-2); border-radius: 99px; overflow: hidden; }
+  .bar > i { display: block; height: 100%; background: var(--ok); border-radius: 99px; }
+  .practice .label { font-size: 14px; min-width: 0; }
+  .practice .label b { display: block; font-weight: 600; }
+  .practice .label span { color: var(--ink-2); font-size: 13px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 18px 12px; }
+  .stamp { text-align: center; }
+  .seal {
+    width: 76px; height: 76px; margin: 0 auto 8px; border-radius: 50%;
+    display: grid; place-items: center; position: relative;
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", "Songti SC", serif;
+    font-size: 34px; line-height: 1;
+  }
+  .got .seal {
+    color: var(--shu); border: 3px solid var(--shu); background: var(--shu-soft);
+    transform: rotate(-6deg);
+  }
+  .got .seal::after {
+    content: ""; position: absolute; inset: 5px; border-radius: 50%; border: 1px solid rgba(184, 52, 42, .55);
+  }
+  .empty .seal { color: #C9C1B0; border: 2px dashed #CFC7B6; }
+  .stamp b { display: block; font-size: 13px; font-weight: 600; }
+  .stamp span { display: block; font-size: 12px; color: var(--ink-2); }
+  .empty b { color: var(--ink-2); font-weight: 500; }
+  .foot { margin-top: 26px; padding-top: 14px; border-top: 1px solid var(--rule); color: var(--ink-2); font-size: 12.5px; }
+</style>
+</head>
+<body>
+  <p class="eyebrow" id="eyebrow"></p>
+  <h1 id="title"></h1>
+  <p class="sub" id="sub"></p>
+  <div class="practice" id="practice">
+    <div class="label"><b id="pTitle"></b><span id="pText"></span></div>
+    <div class="bar" aria-hidden="true"><i id="pBar" style="width:0%"></i></div>
+  </div>
+  <div class="grid" id="grid"></div>
+  <p class="foot" id="foot"></p>
+<script>
+  // Stamp catalogue. A room awards its stamp from a "stamp-<id>" area; unknown ids still show.
+  var CATALOGUE = [
+    { id: "lobby",    k: "迎", en: "Entrance",       ja: "エントランス" },
+    { id: "practice", k: "習", en: "Practice",       ja: "練習" },
+    { id: "team",     k: "会", en: "Team room",      ja: "チームルーム" },
+    { id: "washitsu", k: "和", en: "Tatami room",    ja: "和室" },
+    { id: "common",   k: "談", en: "Common room",    ja: "談話室" },
+    { id: "seminar",  k: "講", en: "Seminar room",   ja: "セミナー室" },
+    { id: "gallery",  k: "展", en: "Gallery",        ja: "ギャラリー" },
+    { id: "office",   k: "席", en: "Office visit",   ja: "オフィス訪問" }
+  ];
+  var T = {
+    en: { eyebrow: "Kanji Commons", title: "My card", sub: "Stamps you have collected in the rooms.",
+          pTitle: "Practice", pNone: "Not started yet. Find the practice room off the entrance.",
+          pSome: "{n} of {t} steps done", pDone: "Complete. You're ready for any meeting.",
+          foot: "Stamps are saved for this world." },
+    ja: { eyebrow: "Kanji Commons", title: "マイカード", sub: "各部屋で集めたスタンプです。",
+          pTitle: "練習", pNone: "まだ始めていません。練習室はエントランスの近くにあります。",
+          pSome: "{t} ステップ中 {n} ステップ完了", pDone: "完了しました。どの会議にも参加できます。",
+          foot: "スタンプはこのワールドに保存されます。" }
+  };
+  var q = new URLSearchParams(location.search);
+  var lang = q.get("lang") === "ja" ? "ja" : "en";
+  document.documentElement.lang = lang;
+  var have = (q.get("stamps") || "").split(",").filter(Boolean);
+  var steps = parseInt(q.get("practice") || "0", 10) || 0;
+  var total = parseInt(q.get("total") || "0", 10) || 0;
+  var s = T[lang];
+  function set(id, text) { document.getElementById(id).textContent = text; }
+  set("eyebrow", s.eyebrow); set("title", s.title); set("sub", s.sub); set("pTitle", s.pTitle); set("foot", s.foot);
+  var practiceDone = have.indexOf("practice") >= 0;
+  set("pText", practiceDone ? s.pDone : (steps > 0 ? s.pSome.replace("{n}", steps).replace("{t}", total || "?") : s.pNone));
+  document.getElementById("pBar").style.width = practiceDone ? "100%" : (total ? Math.round(100 * steps / total) : 0) + "%";
+  var ids = CATALOGUE.map(function (c) { return c.id; });
+  var list = CATALOGUE.slice();
+  have.forEach(function (h) { if (ids.indexOf(h) < 0) list.push({ id: h, k: "印", en: h, ja: h }); });
+  var grid = document.getElementById("grid");
+  list.forEach(function (c) {
+    var got = have.indexOf(c.id) >= 0;
+    var el = document.createElement("div");
+    el.className = "stamp " + (got ? "got" : "empty");
+    var seal = document.createElement("div"); seal.className = "seal"; seal.textContent = c.k;
+    var b = document.createElement("b"); b.textContent = lang === "ja" ? c.ja : c.en;
+    var sp = document.createElement("span"); sp.textContent = lang === "ja" ? c.en : c.ja;
+    el.appendChild(seal); el.appendChild(b); el.appendChild(sp);
+    grid.appendChild(el);
+  });
+</script>
+</body>
+</html>
