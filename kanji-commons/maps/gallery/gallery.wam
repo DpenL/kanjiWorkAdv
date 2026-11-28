@@ -9,7 +9,7 @@
  "entities": {
   "217a37f0-6fe5-5e2e-bec2-3787b15a9cd9": {
    "prefabRef": {
-    "id": "KC Japanese:Enso Scroll:#566279:Down",
+    "id": "KC Japanese:Hanging Scroll:#4A4A60:Down",
     "collectionName": "KC Japanese"
    },
    "x": 256,
@@ -355,7 +355,7 @@
     "collectionName": "LimeZu Modern Interior"
    },
    "x": 304,
-   "y": 560,
+   "y": 552,
    "properties": []
   },
   "87c8bb44-5773-57ba-82ad-b4820a2965c4": {
@@ -373,7 +373,7 @@
     "collectionName": "LimeZu Modern Interior"
    },
    "x": 432,
-   "y": 560,
+   "y": 552,
    "properties": []
   },
   "0db41f02-9192-525a-afb6-cf5ac600344e": {

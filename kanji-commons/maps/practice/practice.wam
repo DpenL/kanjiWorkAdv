@@ -31,7 +31,7 @@
     "collectionName": "LimeZu Modern Interior"
    },
    "x": 320,
-   "y": 352,
+   "y": 376,
    "properties": []
   },
   "78e8fd4e-3ce5-5d4e-8abb-2edf0f3dd8c5": {
@@ -40,7 +40,7 @@
     "collectionName": "LimeZu Modern Interior"
    },
    "x": 352,
-   "y": 352,
+   "y": 376,
    "properties": []
   },
   "5de577cf-fac0-5b19-bdbe-b1093067f7a5": {
@@ -77,24 +77,6 @@
    },
    "x": 256,
    "y": 262,
-   "properties": []
-  },
-  "c5b5197b-5191-5600-be54-d6cb9b70865b": {
-   "prefabRef": {
-    "id": "LimeZu Modern Interior:Potted Plant:#465E62:Down",
-    "collectionName": "LimeZu Modern Interior"
-   },
-   "x": 320,
-   "y": 192,
-   "properties": []
-  },
-  "a1fb7ce1-4140-5a69-9bae-b3f117c1e9c8": {
-   "prefabRef": {
-    "id": "LimeZu Modern Interior:Bush Potted Plant:#465E62:Down",
-    "collectionName": "LimeZu Modern Interior"
-   },
-   "x": 128,
-   "y": 160,
    "properties": []
   },
   "bb3f63ef-404b-52bb-98f2-98e57b8edf0e": {
@@ -151,15 +133,6 @@
    "y": 96,
    "properties": []
   },
-  "60511c70-5263-5fae-a5a7-0387b78875f4": {
-   "prefabRef": {
-    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
-    "collectionName": "KC Japanese"
-   },
-   "x": 127,
-   "y": 51,
-   "properties": []
-  },
   "f08054fd-c02e-56ae-af09-b97b6eedb431": {
    "prefabRef": {
     "id": "LimeZu Modern Interior:Museum Bench:#A85F46:Down",
@@ -167,24 +140,6 @@
    },
    "x": 192,
    "y": 64,
-   "properties": []
-  },
-  "894e99ed-bd83-55bd-a6a3-8348da8d2f34": {
-   "prefabRef": {
-    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
-    "collectionName": "KC Japanese"
-   },
-   "x": 287,
-   "y": 51,
-   "properties": []
-  },
-  "88535917-0bc8-5e0c-8b25-27e60165b14a": {
-   "prefabRef": {
-    "id": "KC Japanese:Enso Scroll:#566279:Down",
-    "collectionName": "KC Japanese"
-   },
-   "x": 352,
-   "y": 0,
    "properties": []
   },
   "9bb77243-25cc-5f47-bec0-128aa66ae959": {
@@ -270,11 +225,11 @@
   },
   "406a731a-eb9f-5ab7-ac1e-100914b091e8": {
    "prefabRef": {
-    "id": "LimeZu Modern Interior:Book Stand Full:#E63F38:Down",
-    "collectionName": "LimeZu Modern Interior"
+    "id": "KC Japanese:Standing Kanban:#89512A:Down",
+    "collectionName": "KC Japanese"
    },
-   "x": 544,
-   "y": 320,
+   "x": 561,
+   "y": 340,
    "properties": []
   },
   "a5d6c6a5-9b50-5dd6-81a3-561da6e1aecb": {
@@ -284,15 +239,6 @@
    },
    "x": 544,
    "y": 416,
-   "properties": []
-  },
-  "6ff8c025-fab2-529a-86b8-811d28bf2c3f": {
-   "prefabRef": {
-    "id": "KC Japanese:Paper Floor Lamp:#FFF59A:Down",
-    "collectionName": "KC Japanese"
-   },
-   "x": 607,
-   "y": 371,
    "properties": []
   },
   "f84ed9fe-7141-5936-afbe-835f71bff933": {
@@ -324,7 +270,7 @@
   },
   "68ece020-d1c7-5d31-8eeb-5dd4c21ce4d2": {
    "prefabRef": {
-    "id": "LimeZu Modern Interior:Japanese Wood Table:#676980:Down",
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#AF6349:Down",
     "collectionName": "LimeZu Modern Interior"
    },
    "x": 128,
@@ -401,6 +347,24 @@
    },
    "x": 576,
    "y": 416,
+   "properties": []
+  },
+  "904e4036-5a6b-42f0-bd2b-04746e5299da": {
+   "prefabRef": {
+    "id": "KC Japanese:Stone Lantern:#C3BAAF:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 128,
+   "y": 176,
+   "properties": []
+  },
+  "76a4f388-46c9-4efc-abca-668fe2eeff2a": {
+   "prefabRef": {
+    "id": "KC Japanese:Tsukubai Basin:#6FA0BC:Down",
+    "collectionName": "KC Japanese"
+   },
+   "x": 325,
+   "y": 212,
    "properties": []
   }
  },
@@ -576,7 +540,7 @@
     {
      "id": "f21f8556-8784-4b55-a686-3ce8c5a810f6",
      "type": "areaDescriptionProperties",
-     "description": "Walk to the stamp book, then open 'My card' in the apps menu to see your stamps. || スタンプ帳の前まで歩き、アプリメニューの「マイカード」を開いて、スタンプを見てみましょう。",
+     "description": "Walk to the sign marked 習, then open 'My card' in the apps menu to see your stamps. || 「習」の看板の前まで歩き、アプリメニューの「マイカード」を開いて、スタンプを見てみましょう。",
      "searchable": false
     }
    ]

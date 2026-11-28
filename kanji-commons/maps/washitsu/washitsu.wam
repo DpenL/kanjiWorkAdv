@@ -64,23 +64,13 @@
   },
   "57101404-4b78-5fbf-96e7-59723e91be0b": {
    "prefabRef": {
-    "id": "KC Japanese:Kanban Sign:#8C5A2B:Down",
+    "id": "KC Japanese:Kanban Sign:#7C4A1B:Down",
     "collectionName": "KC Japanese"
    },
-   "x": 228,
+   "x": 230,
    "y": 32,
    "properties": [],
    "id": "57101404-4b78-5fbf-96e7-59723e91be0b"
-  },
-  "c0e40883-9c62-5f9f-8a73-cbfd16ba27bc": {
-   "prefabRef": {
-    "id": "KC Japanese:Bamboo Planter:#74B453:Down",
-    "collectionName": "KC Japanese"
-   },
-   "x": 288,
-   "y": 32,
-   "properties": [],
-   "id": "c0e40883-9c62-5f9f-8a73-cbfd16ba27bc"
   },
   "76e7b011-ad3e-568f-acda-0be26c5ed653": {
    "prefabRef": {
@@ -258,7 +248,7 @@
     "collectionName": "LimeZu Modern Interior"
    },
    "x": 272,
-   "y": 225,
+   "y": 232,
    "properties": [],
    "id": "c393e56b-891b-57a2-acf4-0e5f2bbf48da"
   },

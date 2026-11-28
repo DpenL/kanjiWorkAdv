@@ -97,6 +97,7 @@ The renderer draws a room the way WorkAdventure does, furniture included, so it 
 
 - **Two kinds of pixel art.** WorkAdventure's furniture library mixes chunky pieces with bold outlines and finer ones with thin lines. Most rooms keep to one kind; the lobby and the seminar room still mix them in places.
 - **Two wall styles.** The studio rooms use light plaster walls, the Japanese rooms wood and paper. The lobby joins both, and its back wall is one tile taller than elsewhere so the door plaques fit above the doors.
+- **Japanese look.** A review by someone who knows Japanese interiors (`docs/REVIEW-JP-28NOV.md`) led to fixes: mourning lanterns removed, warm washi, one scroll glyph per room, tatami without four-corner joints. Still open: plaster walls instead of planks, shoe zones in front of tatami, the back view of the floor chairs, Japanese gardens and the common room B shelves.
 - **Japanese text.** Plaques, guide texts, the stamp card and the guest page were written carefully but not yet checked by a native speaker.
 - **Placeholder links.** Every `fallback-*` zone and board spot points to `https://example.org/…` until the real video tool and notes tool are chosen; `tools/check_world.py` lists them.
 - **Not yet tested inside WorkAdventure.** The script is tested against a stand-in (`tools/test_room_script.mjs`); the first real test is after the upload.

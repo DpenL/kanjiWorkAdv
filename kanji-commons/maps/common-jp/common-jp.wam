@@ -103,7 +103,7 @@
   },
   "b293b997-f1aa-58e1-af63-29223a923d16": {
    "prefabRef": {
-    "id": "KC Japanese:Enso Scroll:#566279:Down",
+    "id": "KC Japanese:Hanging Scroll:#3A3A50:Down",
     "collectionName": "KC Japanese"
    },
    "x": 328,
@@ -272,15 +272,6 @@
    "y": 303,
    "properties": []
   },
-  "eda245b2-fbe0-569f-9c96-126ed9f45920": {
-   "prefabRef": {
-    "id": "LimeZu Modern Interior:Japanese Chair:#529760:Down",
-    "collectionName": "LimeZu Modern Interior"
-   },
-   "x": 64,
-   "y": 306,
-   "properties": []
-  },
   "c03f7ff6-d2c9-561f-b910-3cd8ba2d879f": {
    "prefabRef": {
     "id": "LimeZu Modern Interior:Japanese Small Drawer:#916662:Down",
@@ -331,13 +322,13 @@
     "id": "LimeZu Modern Interior:Japanese Slipper:#AB9078:Down",
     "collectionName": "LimeZu Modern Interior"
    },
-   "x": 448,
+   "x": 368,
    "y": 452,
    "properties": []
   },
   "21895d36-2ced-5dde-9cae-2b24c18fd2d4": {
    "prefabRef": {
-    "id": "LimeZu Modern Interior:Japanese Wood Table:#676980:Down",
+    "id": "LimeZu Modern Interior:Japanese Wood Table:#AF6349:Down",
     "collectionName": "LimeZu Modern Interior"
    },
    "x": 544,

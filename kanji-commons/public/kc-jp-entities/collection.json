@@ -743,6 +743,65 @@
      1
     ]
    ]
+  },
+  {
+   "id": "KC Japanese:Hanging Scroll:#3A3A50:Down",
+   "name": "Hanging Scroll",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Decoration"
+   ],
+   "imagePath": "kakejiku_kawa.png",
+   "direction": "Down",
+   "color": "#3A3A50",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Hanging Scroll:#4A4A60:Down",
+   "name": "Hanging Scroll",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Decoration"
+   ],
+   "imagePath": "kakejiku_tsuki.png",
+   "direction": "Down",
+   "color": "#4A4A60",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Standing Kanban:#89512A:Down",
+   "name": "Standing Kanban",
+   "tags": [
+    "Japanese",
+    "Sign"
+   ],
+   "imagePath": "standing_kanban_narau.png",
+   "direction": "Down",
+   "color": "#89512A",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Kanban Sign:#7C4A1B:Down",
+   "name": "Kanban Sign",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Sign"
+   ],
+   "imagePath": "kanban_h_ichiji.png",
+   "direction": "Down",
+   "color": "#7C4A1B",
+   "depthOffset": -64
   }
  ]
 }
