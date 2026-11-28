@@ -12,6 +12,25 @@ export interface KcArea {
 }
 
 let cache: KcArea[] | undefined;
+// On a map loaded from a plain web host (the GitHub Pages edition) there is no map editor: the zones are
+// Tiled "area" objects, with their settings in a "description" property. Then events come from WA.room.area.
+let tiledMode = false;
+
+async function tiledAreas(): Promise<KcArea[]> {
+    const map = (await WA.room.getTiledMap()) as unknown as {
+        layers: { type: string; objects?: { name: string; type?: string; class?: string; x: number; y: number; width: number; height: number; properties?: { name: string; value: unknown }[] }[] }[];
+    };
+    const out: KcArea[] = [];
+    for (const layer of map.layers || []) {
+        if (layer.type !== "objectgroup") continue;
+        for (const o of layer.objects || []) {
+            if ((o.type || o.class) !== "area" || !o.name) continue;
+            const d = (o.properties || []).find((p) => p.name === "description");
+            out.push({ name: o.name, description: String(d?.value ?? ""), x: o.x, y: o.y, width: o.width, height: o.height });
+        }
+    }
+    return out;
+}
 
 export async function listAreas(): Promise<KcArea[]> {
     if (cache) return cache;
@@ -29,6 +48,17 @@ export async function listAreas(): Promise<KcArea[]> {
         console.warn("[kc] could not list map-editor areas", e);
         cache = [];
     }
+    if (cache.length === 0) {
+        try {
+            const tiled = await tiledAreas();
+            if (tiled.length) {
+                cache = tiled;
+                tiledMode = true;
+            }
+        } catch (e) {
+            console.warn("[kc] could not read Tiled areas", e);
+        }
+    }
     return cache;
 }
 
@@ -37,11 +67,11 @@ export async function areasWithPrefix(prefix: string): Promise<KcArea[]> {
 }
 
 export function onEnter(name: string, fn: () => void): void {
-    WA.mapEditor.area.onEnter(name).subscribe(() => fn());
+    (tiledMode ? WA.room.area.onEnter(name) : WA.mapEditor.area.onEnter(name)).subscribe(() => fn());
 }
 
 export function onLeave(name: string, fn: () => void): void {
-    WA.mapEditor.area.onLeave(name).subscribe(() => fn());
+    (tiledMode ? WA.room.area.onLeave(name) : WA.mapEditor.area.onLeave(name)).subscribe(() => fn());
 }
 
 /** First http(s) URL in a text, or undefined. */
