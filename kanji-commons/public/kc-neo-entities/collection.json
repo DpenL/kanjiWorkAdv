@@ -1,0 +1,269 @@
+{
+ "collectionName": "KC Neo",
+ "tags": [
+  "Neo",
+  "Cyberpunk",
+  "KC Neo"
+ ],
+ "collection": [
+  {
+   "id": "KC Neo:Neon Sign:#804030:Down",
+   "name": "Neon Sign",
+   "tags": [
+    "Neo",
+    "Wall",
+    "Sign"
+   ],
+   "imagePath": "neon_kanji_v.png",
+   "direction": "Down",
+   "color": "#804030",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Neo:Neon Sign:#CAAABE:Down",
+   "name": "Neon Sign",
+   "tags": [
+    "Neo",
+    "Wall",
+    "Sign"
+   ],
+   "imagePath": "neon_renshu_v.png",
+   "direction": "Down",
+   "color": "#CAAABE",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Neo:Neon Sign:#9C7E98:Down",
+   "name": "Neon Sign",
+   "tags": [
+    "Neo",
+    "Wall",
+    "Sign"
+   ],
+   "imagePath": "neon_bushu_h.png",
+   "direction": "Down",
+   "color": "#9C7E98",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Neo:Neon Sign:#E65272:Down",
+   "name": "Neon Sign",
+   "tags": [
+    "Neo",
+    "Wall",
+    "Sign"
+   ],
+   "imagePath": "neon_gakushu_h.png",
+   "direction": "Down",
+   "color": "#E65272",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Neo:Vending Machine:#B8BC4C:Down",
+   "name": "Vending Machine",
+   "tags": [
+    "Neo"
+   ],
+   "imagePath": "vending.png",
+   "direction": "Down",
+   "color": "#B8BC4C",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Gachapon:#8A90DA:Down",
+   "name": "Gachapon",
+   "tags": [
+    "Neo"
+   ],
+   "imagePath": "gachapon.png",
+   "direction": "Down",
+   "color": "#8A90DA",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Ramen Stall:#D464B4:Down",
+   "name": "Ramen Stall",
+   "tags": [
+    "Neo",
+    "Food"
+   ],
+   "imagePath": "ramen_yatai.png",
+   "direction": "Down",
+   "color": "#D464B4",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Holo Panel:#A6CE8E:Down",
+   "name": "Holo Panel",
+   "tags": [
+    "Neo",
+    "Screen"
+   ],
+   "imagePath": "holo_panel.png",
+   "direction": "Down",
+   "color": "#A6CE8E",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Server Rack:#F0A268:Down",
+   "name": "Server Rack",
+   "tags": [
+    "Neo"
+   ],
+   "imagePath": "server_rack.png",
+   "direction": "Down",
+   "color": "#F0A268",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Arcade Cabinet:#C27642:Down",
+   "name": "Arcade Cabinet",
+   "tags": [
+    "Neo",
+    "Games"
+   ],
+   "imagePath": "arcade_neo.png",
+   "direction": "Down",
+   "color": "#C27642",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Capsule Pods:#944AD0:Down",
+   "name": "Capsule Pods",
+   "tags": [
+    "Neo"
+   ],
+   "imagePath": "capsule_pods.png",
+   "direction": "Down",
+   "color": "#944AD0",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Holo Koi:#DEB4AA:Down",
+   "name": "Holo Koi",
+   "tags": [
+    "Neo",
+    "Fantasy",
+    "Floor"
+   ],
+   "imagePath": "holo_koi.png",
+   "direction": "Down",
+   "color": "#DEB4AA",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Neo:Lantern Post:#B08884:Down",
+   "name": "Lantern Post",
+   "tags": [
+    "Neo",
+    "Lighting"
+   ],
+   "imagePath": "lamp_post.png",
+   "direction": "Down",
+   "color": "#B08884",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Robo-neko:#825C5E:Down",
+   "name": "Robo-neko",
+   "tags": [
+    "Neo",
+    "Decoration"
+   ],
+   "imagePath": "robo_neko.png",
+   "direction": "Down",
+   "color": "#825C5E",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Neo:Lantern Drone:#CCC638:Down",
+   "name": "Lantern Drone",
+   "tags": [
+    "Neo",
+    "Lighting"
+   ],
+   "imagePath": "drone_lantern.png",
+   "direction": "Down",
+   "color": "#CCC638",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     1
+    ]
+   ]
+  }
+ ]
+}

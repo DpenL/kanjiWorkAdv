@@ -802,6 +802,91 @@
    "direction": "Down",
    "color": "#7C4A1B",
    "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Chochin Lantern:#F2BE96:Down",
+   "name": "Chochin Lantern",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "Lighting"
+   ],
+   "imagePath": "chochin_festival.png",
+   "direction": "Down",
+   "color": "#F2BE96",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC Japanese:Zaisu (back):#C49270:Down",
+   "name": "Zaisu (back)",
+   "tags": [
+    "Japanese",
+    "Chair"
+   ],
+   "imagePath": "zaisu_back.png",
+   "direction": "Down",
+   "color": "#C49270",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Tansu Chest:#96664A:Down",
+   "name": "Tansu Chest",
+   "tags": [
+    "Japanese",
+    "Storage"
+   ],
+   "imagePath": "tansu.png",
+   "direction": "Down",
+   "color": "#96664A",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:Bonsai on Stand:#E0D0D8:Down",
+   "name": "Bonsai on Stand",
+   "tags": [
+    "Japanese",
+    "Plant"
+   ],
+   "imagePath": "bonsai_stand.png",
+   "direction": "Down",
+   "color": "#E0D0D8",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC Japanese:School Chalkboard:#B2A4B2:Down",
+   "name": "School Chalkboard",
+   "tags": [
+    "Japanese",
+    "Wall",
+    "School"
+   ],
+   "imagePath": "chalkboard_green.png",
+   "direction": "Down",
+   "color": "#B2A4B2",
+   "depthOffset": -64
   }
  ]
 }

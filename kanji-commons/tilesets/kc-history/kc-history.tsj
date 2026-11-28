@@ -1,0 +1,37 @@
+{
+ "columns": 2,
+ "image": "kc-history.png",
+ "imageheight": 32,
+ "imagewidth": 64,
+ "margin": 0,
+ "name": "kc-history",
+ "spacing": 0,
+ "tilecount": 2,
+ "tiledversion": "1.10.2",
+ "tileheight": 32,
+ "tilewidth": 32,
+ "type": "tileset",
+ "version": "1.10",
+ "tiles": [
+  {
+   "id": 0,
+   "properties": [
+    {
+     "name": "label",
+     "type": "string",
+     "value": "ishigaki"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "properties": [
+    {
+     "name": "label",
+     "type": "string",
+     "value": "engawa"
+    }
+   ]
+  }
+ ]
+}

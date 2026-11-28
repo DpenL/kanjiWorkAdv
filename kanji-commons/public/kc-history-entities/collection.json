@@ -1,0 +1,278 @@
+{
+ "collectionName": "KC History",
+ "tags": [
+  "History",
+  "Fantasy",
+  "KC History"
+ ],
+ "collection": [
+  {
+   "id": "KC History:Byobu Screen:#804030:Down",
+   "name": "Byobu Screen",
+   "tags": [
+    "History",
+    "Decoration"
+   ],
+   "imagePath": "byobu_gold.png",
+   "direction": "Down",
+   "color": "#804030",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Irori Hearth:#CAAABE:Down",
+   "name": "Irori Hearth",
+   "tags": [
+    "History",
+    "Floor"
+   ],
+   "imagePath": "irori.png",
+   "direction": "Down",
+   "color": "#CAAABE",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC History:Hibachi Brazier:#9C7E98:Down",
+   "name": "Hibachi Brazier",
+   "tags": [
+    "History"
+   ],
+   "imagePath": "hibachi.png",
+   "direction": "Down",
+   "color": "#9C7E98",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Yoroi Armour:#E65272:Down",
+   "name": "Yoroi Armour",
+   "tags": [
+    "History",
+    "Decoration"
+   ],
+   "imagePath": "yoroi.png",
+   "direction": "Down",
+   "color": "#E65272",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Katana Stand:#B8BC4C:Down",
+   "name": "Katana Stand",
+   "tags": [
+    "History",
+    "Decoration"
+   ],
+   "imagePath": "katana_kake.png",
+   "direction": "Down",
+   "color": "#B8BC4C",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Wagasa Umbrella:#8A90DA:Down",
+   "name": "Wagasa Umbrella",
+   "tags": [
+    "History",
+    "Decoration"
+   ],
+   "imagePath": "wagasa.png",
+   "direction": "Down",
+   "color": "#8A90DA",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Daruma Doll:#D464B4:Down",
+   "name": "Daruma Doll",
+   "tags": [
+    "History",
+    "Decoration"
+   ],
+   "imagePath": "daruma.png",
+   "direction": "Down",
+   "color": "#D464B4",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Maneki-neko:#A6CE8E:Down",
+   "name": "Maneki-neko",
+   "tags": [
+    "History",
+    "Decoration"
+   ],
+   "imagePath": "maneki_neko.png",
+   "direction": "Down",
+   "color": "#A6CE8E",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Tanuki Statue:#F0A268:Down",
+   "name": "Tanuki Statue",
+   "tags": [
+    "History",
+    "Decoration"
+   ],
+   "imagePath": "tanuki.png",
+   "direction": "Down",
+   "color": "#F0A268",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Taiko Drum:#C27642:Down",
+   "name": "Taiko Drum",
+   "tags": [
+    "History",
+    "Music"
+   ],
+   "imagePath": "taiko.png",
+   "direction": "Down",
+   "color": "#C27642",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Chochin-obake:#944AD0:Down",
+   "name": "Chochin-obake",
+   "tags": [
+    "Fantasy",
+    "Yokai"
+   ],
+   "imagePath": "chochin_obake.png",
+   "direction": "Down",
+   "color": "#944AD0",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC History:Kasa-obake:#DEB4AA:Down",
+   "name": "Kasa-obake",
+   "tags": [
+    "Fantasy",
+    "Yokai"
+   ],
+   "imagePath": "kasa_obake.png",
+   "direction": "Down",
+   "color": "#DEB4AA",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     0
+    ],
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Hitodama Wisp:#B08884:Down",
+   "name": "Hitodama Wisp",
+   "tags": [
+    "Fantasy",
+    "Lighting"
+   ],
+   "imagePath": "hitodama.png",
+   "direction": "Down",
+   "color": "#B08884",
+   "depthOffset": -8,
+   "collisionGrid": [
+    [
+     1
+    ]
+   ]
+  },
+  {
+   "id": "KC History:Kitsune Mask:#825C5E:Down",
+   "name": "Kitsune Mask",
+   "tags": [
+    "Fantasy",
+    "Wall",
+    "Decoration"
+   ],
+   "imagePath": "kitsune_mask.png",
+   "direction": "Down",
+   "color": "#825C5E",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC History:Kawara Eave:#CCC638:Down",
+   "name": "Kawara Eave",
+   "tags": [
+    "History",
+    "Wall",
+    "Roof"
+   ],
+   "imagePath": "kawara_eave.png",
+   "direction": "Down",
+   "color": "#CCC638",
+   "depthOffset": -64
+  },
+  {
+   "id": "KC History:Arched Bridge:#9E9AC6:Down",
+   "name": "Arched Bridge",
+   "tags": [
+    "History",
+    "Outdoor"
+   ],
+   "imagePath": "taikobashi.png",
+   "direction": "Down",
+   "color": "#9E9AC6",
+   "depthOffset": -64
+  }
+ ]
+}

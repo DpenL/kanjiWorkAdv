@@ -1,0 +1,67 @@
+{
+ "columns": 5,
+ "image": "kc-neo.png",
+ "imageheight": 32,
+ "imagewidth": 160,
+ "margin": 0,
+ "name": "kc-neo",
+ "spacing": 0,
+ "tilecount": 5,
+ "tiledversion": "1.10.2",
+ "tileheight": 32,
+ "tilewidth": 32,
+ "type": "tileset",
+ "version": "1.10",
+ "tiles": [
+  {
+   "id": 0,
+   "properties": [
+    {
+     "name": "label",
+     "type": "string",
+     "value": "asphalt"
+    }
+   ]
+  },
+  {
+   "id": 1,
+   "properties": [
+    {
+     "name": "label",
+     "type": "string",
+     "value": "asphalt_neon"
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "properties": [
+    {
+     "name": "label",
+     "type": "string",
+     "value": "grating"
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "properties": [
+    {
+     "name": "label",
+     "type": "string",
+     "value": "crosswalk"
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "properties": [
+    {
+     "name": "label",
+     "type": "string",
+     "value": "neon_strip"
+    }
+   ]
+  }
+ ]
+}
