@@ -11,7 +11,7 @@ github.io only gets its .tmj, so this script bakes the .wam into the .tmj:
 Then the normal build runs on that copy. The browser map editor, WorkAdventure's own meeting rooms and
 the megaphone need map storage and are not part of this edition.
 
-Usage: python3 -I tools/pages_build.py OUT_DIR      (OUT_DIR/dist is what GitHub Pages serves)
+Usage: python3 -I tools/pages_build.py OUT_DIR [world|public]   (OUT_DIR/stage/dist is what GitHub Pages serves)
 """
 import glob, json, os, shutil, subprocess, sys
 from PIL import Image
@@ -19,6 +19,9 @@ from PIL import Image
 K = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SP = os.path.dirname(K)
 OUT = os.path.abspath(sys.argv[1])
+# Doors: "world" (default) links sibling rooms of a private world, which must be added in the world's admin
+# under the room ids as their names (lobby, team-room, ...). "public" links the map files, for /_/ links.
+EXITS = sys.argv[2] if len(sys.argv) > 2 else "world"
 SRC = os.path.join(OUT, "src-copy")
 IDX = json.load(open(f"{SP}/tools/prefab_index.json"))
 
@@ -128,8 +131,14 @@ def bake(room, P):
         if desc:
             tp.append({"name": "description", "type": "string", "value": desc})
         if "exit" in props:
-            url = props["exit"].get("url", "").replace(".wam", ".tmj")
-            tp.append({"name": "exitUrl", "type": "string", "value": url + ("#" + props["exit"]["areaName"] if props["exit"].get("areaName") else "")})
+            url = props["exit"].get("url", "")
+            entry = "#" + props["exit"]["areaName"] if props["exit"].get("areaName") else ""
+            if EXITS == "world":
+                # a sibling room of the private world: /@/org/world/lobby -> /@/org/world/team-room
+                target = os.path.basename(url).rsplit(".", 1)[0]
+                tp.append({"name": "exitUrl", "type": "string", "value": target + entry})
+            else:
+                tp.append({"name": "exitUrl", "type": "string", "value": url.replace(".wam", ".tmj") + entry})
         if "livekitRoomProperty" in props or "jitsiRoomProperty" in props:
             tp.append({"name": "jitsiRoom", "type": "string", "value": f"kanji-commons-{room}-{a['name']}"})
         if "silent" in props:
