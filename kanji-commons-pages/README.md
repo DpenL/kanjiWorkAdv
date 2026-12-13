@@ -23,5 +23,19 @@ in the world must end in the name in the first column, because the doors link si
 | `seminar` | Seminar room / セミナー室 | https://dpenl.github.io/kanjiWorkAdv/kanji-commons-pages/maps/seminar/seminar.tmj |
 | `gallery` | Gallery / ギャラリー | https://dpenl.github.io/kanjiWorkAdv/kanji-commons-pages/maps/gallery/gallery.tmj |
 
+## Ready for meetings: the team room
+
+- Invitation link that lands a guest at the table: `https://play.workadventu.re/@/<org>/kanji-commons/team-room#table`
+  (copy the first part from the address bar while you stand in the team room).
+- Walking onto the table zone joins the table's call (Jitsi). Walking up to someone opens a small chat as usual.
+- The board wall opens the shared sketch board (Excalidraw) inside the room: press SPACE at the board.
+- The camera sign next to the table, and the "Video link" button in the top bar, give the plain video link.
+- Links in this room:
+  - board-table (sketch board): https://excalidraw.com/#room=211a7c71cfdc1e60e1b9,avOWDN5qUoqxJQwDzkPJjA
+  - fallback-table (plain video link): https://meet.jit.si/KanjiCommons-TeamTable-4ff03e48
+
+The sketch board keeps its drawing on Excalidraw's servers, but Excalidraw does not promise how long.
+After each meeting, export it (menu, "Export image" or "Save to...") into the project folder.
+
 Not in this edition, because they need WorkAdventure's map storage: editing rooms in the browser,
 WorkAdventure's own meeting rooms (tables use Jitsi here), the megaphone in the seminar room and claiming offices.
