@@ -149,6 +149,17 @@ def bake(room, P):
         objs.append({"id": oid, "name": a["name"], "type": "area", "class": "area", "x": a["x"], "y": a["y"], "width": a["width"],
                      "height": a["height"], "rotation": 0, "visible": True, "properties": tp})
         oid += 1
+        if a["name"].startswith("meet-"):
+            # an entry at the table, for invitation links such as .../team-room#table
+            entry = a["name"][len("meet-"):]
+            coll = next(l for l in m["layers"] if l.get("name") == "collisions")["data"]
+            cells = [0] * (W * H)
+            for ty in range(a["y"] // 32, (a["y"] + a["height"]) // 32):
+                for tx in range(a["x"] // 32, (a["x"] + a["width"]) // 32):
+                    if 0 <= tx < W and 0 <= ty < H and not coll[ty * W + tx]:
+                        cells[ty * W + tx] = floor_gid
+            if any(cells) and not any(l.get("name") == entry for l in m["layers"]):
+                m["layers"].insert(0, tile_layer(entry, cells, visible=False, props=[{"name": "startLayer", "type": "bool", "value": True}]))
         if "start" in props:
             cells = [0] * (W * H)
             for ty in range(a["y"] // 32, (a["y"] + a["height"] + 31) // 32):

@@ -155,7 +155,8 @@ function check(label, cond, detail = "") {
 
 // ---------- Team room: the plain video link ----------
 {
-    const r = await boot(loadAreas("team-room"), { mapURL: "https://storage.example/kc/maps/team-room/team-room.tmj" });
+    // a room whose spot still has the placeholder link (rooms get real links when they go live)
+    const r = await boot(loadAreas("team-room", { "fallback-table": "Plain video link: https://example.org/configure-video-link" }), { mapURL: "https://storage.example/kc/maps/team-room/team-room.tmj" });
     check("team room: no banner on arrival", r.text() === null, r.text());
     r.enter("fallback-table");
     check("the spot by the table offers the link on SPACE", /SPACE/.test(r.w.action?.message || ""), r.w.action?.message);

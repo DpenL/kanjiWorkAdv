@@ -435,7 +435,7 @@
    "properties": [
     {
      "type": "openWebsite",
-     "link": "https://example.org/configure-board",
+     "link": "https://excalidraw.com/#room=211a7c71cfdc1e60e1b9,avOWDN5qUoqxJQwDzkPJjA",
      "newTab": false,
      "closable": true,
      "trigger": "onaction",
@@ -456,7 +456,7 @@
     {
      "type": "areaDescriptionProperties",
      "searchable": false,
-     "description": "Plain video link for the team table: https://example.org/configure-video-link",
+     "description": "Plain video link for the team table: https://meet.jit.si/KanjiCommons-TeamTable-4ff03e48",
      "id": "18789f67-c6b6-5d77-b4f0-6a7ab2e0a0db"
     }
    ]
