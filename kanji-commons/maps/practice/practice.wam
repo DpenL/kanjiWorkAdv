@@ -374,7 +374,7 @@
    "x": 320,
    "y": 416,
    "width": 64,
-   "height": 64,
+   "height": 32,
    "visible": true,
    "name": "arrival",
    "properties": [

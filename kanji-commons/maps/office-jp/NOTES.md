@@ -11,7 +11,7 @@ Template B, a small personal office for one informant (expert). The informant's 
 | Area | Pixel rect (x, y, w, h) | Tiles | Properties | Purpose |
 |---|---|---|---|---|
 | `personal-office` | 32, 96, 352, 224 | 1,3 11×7 | personal area (claim: dynamic, tags ['informant'], ownerId null) | The whole room. An informant (tag `informant`) claims it; visitors then see the owner's visit card when the owner is away. |
-| `arrival` | 160, 256, 64, 64 | 5,8 2×2 | start (default) | Default start, just inside the door. |
+| `arrival` | 160, 256, 64, 32 | 5,8 2×1 | start (default) | Default start, two rows inside the door: arriving on the row right above the exit sent players straight back out. |
 | `exit-lobby` | 160, 320, 64, 32 | 5,10 2×1 | exit → ../lobby/lobby.wam #from-offices | Door back to the lobby (lands on the lobby's `from-offices`). The integrator fixes the URL. |
 | `door-sign` | 128, 256, 128, 64 | 4,8 4×2 | tooltip "Office · オフィス" (4 s) | Shows the room name on arrival. Owners can change it to their name. |
 | `board-office` | 256, 96, 64, 32 | 8,3 2×1 | openWebsite https://example.org/configure-board (on action) | Board above the guest table: SPACE opens the notes board (URL set by the script). |

@@ -10,7 +10,7 @@ Template A, one common room per partner school. Door at the bottom centre; a doo
 
 | Area | Pixel rect (x, y, w, h) | Tiles | Properties | Purpose |
 |---|---|---|---|---|
-| `arrival` | 352, 416, 64, 64 | 11,13 2×2 | start (default) | Default start, just inside the door. |
+| `arrival` | 352, 416, 64, 32 | 11,13 2×1 | start (default) | Default start, two rows inside the door: arriving on the row right above the exit sent players straight back out. |
 | `exit-lobby` | 352, 480, 64, 32 | 11,15 2×1 | exit → ../lobby/lobby.wam #from-common-1 | Door back to the lobby (lands on the lobby's `from-common-1`). The integrator fixes the URL. |
 | `door-sign` | 320, 416, 128, 64 | 10,13 4×2 | tooltip "Common room · 談話室" (4 s) | Shows the room name when people arrive or leave. |
 | `cafe` | 32, 96, 224, 160 | 1,3 7×5 | (no property: a named zone) | Doors-open cafe for before and after meetings (no property; for scripts and the editor). |

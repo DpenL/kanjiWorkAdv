@@ -436,7 +436,7 @@
     {
      "type": "openWebsite",
      "link": "https://excalidraw.com/#room=211a7c71cfdc1e60e1b9,avOWDN5qUoqxJQwDzkPJjA",
-     "newTab": false,
+     "newTab": true,
      "closable": true,
      "trigger": "onaction",
      "triggerMessage": "Press SPACE to open the team board (notes)",

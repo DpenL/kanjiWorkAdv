@@ -29,7 +29,7 @@ Each stand has two zones: `stand-<n>` opens a link in a new tab, and `info-stand
 | `info-stand-5` | 33, 17, 1, 1 | text: Stand 5: add a game or tool in the map editor. \|\| スタンド5：マップエディターでゲームやツ… |
 | `meet-stand-1` | 18, 7, 6, 5 | meeting zone, joins muted |
 | `meet-stand-3` | 18, 14, 5, 5 | meeting zone, joins muted |
-| `arrival` | 16, 19, 4, 2 | start (default) |
+| `arrival` | 16, 19, 4, 1 | start (default), two rows inside the door (one row lower sent players straight back out) |
 | `door-sign` | 16, 19, 4, 2 | sign: "Gallery · ギャラリー" |
 | `exit-lobby` | 17, 21, 2, 1 | door to `lobby`, lands on `from-gallery` |
 | `stamp-gallery` | 13, 18, 10, 1 | text: Gallery \|\| ギャラリー |

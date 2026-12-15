@@ -6,7 +6,8 @@ github.io only gets its .tmj, so this script bakes the .wam into the .tmj:
 - furniture is drawn into two tile layers: below the players, and above them for the upper part of tall
   pieces (the part a player can walk behind); their collision grids go into the collisions layer
 - every zone becomes a Tiled "area" object with its settings: description, exitUrl (to the other room's
-  .tmj and entry), jitsiRoom for meeting tables, silent, openWebsite
+  .tmj and entry), jitsiRoom for meeting tables, silent, openWebsite (openTab when the zone opens its
+  site in a new browser tab: some sites, such as excalidraw.com, refuse to run inside the room)
 - every start zone becomes an invisible entry layer of the same name (the default one also named "start")
 Then the normal build runs on that copy. The browser map editor, WorkAdventure's own meeting rooms and
 the megaphone need map storage and are not part of this edition.
@@ -144,7 +145,8 @@ def bake(room, P):
         if "silent" in props:
             tp.append({"name": "silent", "type": "bool", "value": True})
         if "openWebsite" in props and props["openWebsite"].get("link"):
-            tp.append({"name": "openWebsite", "type": "string", "value": props["openWebsite"]["link"]})
+            site = "openTab" if props["openWebsite"].get("newTab") else "openWebsite"
+            tp.append({"name": site, "type": "string", "value": props["openWebsite"]["link"]})
             tp.append({"name": "openWebsiteTrigger", "type": "string", "value": "onaction"})
         objs.append({"id": oid, "name": a["name"], "type": "area", "class": "area", "x": a["x"], "y": a["y"], "width": a["width"],
                      "height": a["height"], "rotation": 0, "visible": True, "properties": tp})

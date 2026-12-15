@@ -23,7 +23,7 @@ Renders: `renders/seminar__preview.png`, `renders/seminar__overlay_preview.png`.
 | `fallback-breakout-1` | 32, 544, 96, 64 | description = plain video URL | sign spot below breakout 1 (script shows the link) |
 | `fallback-breakout-2` | 832, 544, 96, 64 | description = plain video URL | sign spot below breakout 2 |
 | `board-seminar` | 96, 64, 160, 64 | openWebsite https://example.org/configure-board, onaction, newTab | notes board left of the stage |
-| `arrival` | 416, 544, 128, 64 | start (default) | right inside the door |
+| `arrival` | 416, 544, 128, 32 | start (default) | two rows inside the door (one row lower sent players straight back out) |
 | `door-sign` | 416, 544, 128, 64 | tooltip "Seminar room · セミナー室" (4 s) | room name on arrival |
 | `exit-lobby` | 448, 608, 64, 32 | exit `../lobby/lobby.wam`, areaName `from-seminar` | the door |
 | `stamp-seminar` | 288, 512, 384, 32 | description "Seminar room \|\| セミナー室" | band in front of the arrival; walking into the room collects the stamp |

@@ -9,7 +9,7 @@ A tatami meeting room for eight, in the Japanese look. It is the art lead's spec
 ## Zones (in tiles: x, y, width, height)
 | Name | Tiles | What it does |
 |---|---|---|
-| `arrival` | 6, 9, 2, 1 | Landing spot on the entry stone |
+| `arrival` | 6, 8, 2, 1 | Landing spot on the step with the slippers (on the entry stone, right above the exit, players were sent straight back out) |
 | `exit-lobby` | 6, 10, 2, 1 | Door back to the lobby (`../lobby/lobby.wam`, start area `from-washitsu`) |
 | `meet-table` | 3, 3, 6, 3 | Meeting table; people join muted; the zone lights up when entered |
 | `fallback-table` | 9, 5, 2, 2 | The standing sign with a camera. Its description holds the plain video link (placeholder for now) |

@@ -442,7 +442,7 @@
    "x": 352,
    "y": 416,
    "width": 64,
-   "height": 64,
+   "height": 32,
    "visible": true,
    "properties": [
     {
