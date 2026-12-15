@@ -28,7 +28,8 @@ in the world must end in the name in the first column, because the doors link si
 - Invitation link that lands a guest at the table: `https://play.workadventu.re/@/<org>/kanji-commons/team-room#table`
   (copy the first part from the address bar while you stand in the team room).
 - Walking onto the table zone joins the table's call (Jitsi). Walking up to someone opens a small chat as usual.
-- The board wall opens the shared sketch board (Excalidraw) inside the room: press SPACE at the board.
+- The board wall opens the shared sketch board (Excalidraw) in a new browser tab: press SPACE at the board.
+  (Excalidraw refuses to run inside the room, so it can't open in the side panel.)
 - The camera sign next to the table, and the "Video link" button in the top bar, give the plain video link.
 - Links in this room:
   - board-table (sketch board): https://excalidraw.com/#room=211a7c71cfdc1e60e1b9,avOWDN5qUoqxJQwDzkPJjA
