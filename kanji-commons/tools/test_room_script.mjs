@@ -1,15 +1,16 @@
 // Runs the shared room script (src/kc-room.ts) against a room's real zones with a mock of WorkAdventure.
 // Usage: node tools/test_room_script.mjs            (from the project root; needs node_modules)
 // It checks the guided practice flow in maps/practice and the video-link flow in maps/team-room.
-import { execFileSync } from "node:child_process";
 import { readFileSync, mkdtempSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
+import { fileURLToPath } from "node:url";
 import vm from "node:vm";
+import { buildSync } from "esbuild";
 
-const root = new URL("..", import.meta.url).pathname;
+const root = fileURLToPath(new URL("..", import.meta.url));
 const out = join(mkdtempSync(join(tmpdir(), "kc-test-")), "kc-room.js");
-execFileSync(join(root, "node_modules/.bin/esbuild"), [join(root, "src/kc-room.ts"), "--bundle", "--format=iife", `--outfile=${out}`, "--log-level=error"]);
+buildSync({ entryPoints: [join(root, "src/kc-room.ts")], bundle: true, format: "iife", outfile: out, logLevel: "error" });
 const code = readFileSync(out, "utf8");
 
 function loadAreas(room, patch = {}) {
@@ -20,15 +21,20 @@ function loadAreas(room, patch = {}) {
     });
 }
 
-async function boot(areas, { language = "en", mapURL }) {
+// tiled: the GitHub Pages edition, where the zones are Tiled objects and the map editor has none
+async function boot(areas, { language = "en", mapURL, id = "https://play.workadventu.re/@/org/world/room", tiled = false }) {
     const w = { banner: null, log: [], buttons: {}, action: null, modal: null, handlers: { enter: {}, leave: {} }, timers: [], now: 0 };
     const state = { saveVariable(k, v) { this[k] = v; return Promise.resolve(); } };
     const obs = (kind, name) => ({ subscribe: (fn) => { (w.handlers[kind][name] ||= []).push(fn); return { unsubscribe() {} }; } });
     const WA = {
         onInit: () => Promise.resolve(),
         player: { language, state },
-        room: { mapURL },
-        mapEditor: { area: { list: () => Promise.resolve(areas), onEnter: (n) => obs("enter", n), onLeave: (n) => obs("leave", n) } },
+        room: {
+            mapURL, id,
+            getTiledMap: () => Promise.resolve({ layers: [{ type: "objectgroup", objects: tiled ? areas : [] }] }),
+            area: { onEnter: (n) => obs("enter", n), onLeave: (n) => obs("leave", n) },
+        },
+        mapEditor: { area: { list: () => Promise.resolve(tiled ? [] : areas), onEnter: (n) => obs("enter", n), onLeave: (n) => obs("leave", n) } },
         ui: {
             actionBar: { addButton: (d) => { w.buttons[d.id] = d; }, removeButton: (id) => { delete w.buttons[id]; } },
             banner: {
@@ -170,6 +176,35 @@ function check(label, cond, detail = "") {
     check("with a real link the button offers it", real.w.banner?.link?.url === "https://meet.example.org/kc-team", JSON.stringify(real.w.banner?.link));
     real.advance(120000);
     check("the video note closes after two minutes", real.text() === null, real.text());
+}
+
+// ---------- GitHub Pages edition: the link is the table's own Jitsi call ----------
+{
+    const zone = (name, properties = {}) => ({ name, type: "area", x: 0, y: 0, width: 64, height: 64, properties: Object.entries(properties).map(([n, value]) => ({ name: n, value })) });
+    const placeholder = { description: "https://example.org/configure-video-link" };
+    const world = "https://play.workadventu.re/@/kanji-commons/kanji-commons/";
+    const opts = (room) => ({ mapURL: `https://host.example/maps/${room}/${room}.tmj`, id: world + room, tiled: true });
+    const url = (r) => r.w.banner?.link?.url;
+
+    // the address WorkAdventure itself used for this table (seen in the live room, December 2026)
+    const team = await boot([zone("meet-table", { jitsiRoom: "kanji-commons-team-room-meet-table" }), zone("fallback-table", { description: "https://meet.example.org/old" })], opts("team-room"));
+    team.enter("meet-table");
+    team.click("kc-video");
+    check("pages: the button opens the table's own call", url(team) === "https://coremeet.workadventu.re/ixsyod-kanji-commons-team-room-meet-table", url(team));
+
+    const two = await boot([zone("meet-stand-1", { jitsiRoom: "g-1" }), zone("meet-stand-3", { jitsiRoom: "g-3" }), zone("fallback-gallery", placeholder)], opts("gallery"));
+    two.enter("meet-stand-3");
+    two.click("kc-video");
+    check("pages: each table has its own link", /-g-3$/.test(url(two) || ""), url(two));
+    two.leave("meet-stand-3");
+    two.enter("fallback-gallery");
+    two.space();
+    check("pages: a sign without its own table offers the room's first call", /-g-1$/.test(url(two) || ""), url(two));
+
+    const none = await boot([zone("fallback-lobby", placeholder)], opts("lobby"));
+    none.enter("fallback-lobby");
+    none.space();
+    check("pages: a room without a table says it has no link", /no video link yet/.test(none.text() || ""), none.text());
 }
 
 console.log(failed ? `\n${failed} check(s) failed` : "\nall checks passed");

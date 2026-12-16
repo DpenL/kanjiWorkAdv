@@ -23,7 +23,7 @@ Open the room in WorkAdventure and use the map editor (you need the editor or ad
 |---|---|---|
 | `arrival` | Where people land | nothing |
 | `meet-<id>` | A meeting table; people join muted | nothing |
-| `fallback-<id>` | The marked spot by a table that offers the plain video link. It also feeds the "Video link" button in the top bar | The video call address, for example `https://…` |
+| `fallback-<id>` | The marked spot by a table that offers the plain video link. It also feeds the "Video link" button in the top bar | The video call address, for example `https://…`. Not needed in the GitHub Pages edition: there the link is the table's own Jitsi call |
 | `board-<id>` | Opens the notes board | Set the address in the zone's "open link" setting |
 | `info-<id>` | Press SPACE to read a short text | `English text \|\| 日本語のテキスト`, with one optional address |
 | `stamp-<id>` | Gives a stamp once per person | The stamp's name: `English \|\| 日本語` |
@@ -99,7 +99,8 @@ The renderer draws a room the way WorkAdventure does, furniture included, so it 
 - **Two wall styles.** The studio rooms use light plaster walls, the Japanese rooms wood and paper. The lobby joins both, and its back wall is one tile taller than elsewhere so the door plaques fit above the doors.
 - **Japanese look.** A review by someone who knows Japanese interiors (`docs/REVIEW-JP-28NOV.md`) led to fixes: mourning lanterns removed, warm washi, one scroll glyph per room, tatami without four-corner joints. Still open: plaster walls instead of planks, shoe zones in front of tatami, the back view of the floor chairs, Japanese gardens and the common room B shelves.
 - **Japanese text.** Plaques, guide texts, the stamp card and the guest page were written carefully but not yet checked by a native speaker.
-- **Placeholder links.** Every `fallback-*` zone and board spot points to `https://example.org/…` until the real video tool and notes tool are chosen; `tools/check_world.py` lists them.
+- **Video links in the GitHub Pages edition.** `src/kc/video.ts` repeats how WorkAdventure names a table's Jitsi call and uses its Jitsi server, `coremeet.workadventu.re`. If WorkAdventure changes either, "Video link" opens an empty call: compare it with the address of the call at the table.
+- **Placeholder links.** In the map-storage edition, every `fallback-*` zone and board spot points to `https://example.org/…` until the real video tool and notes tool are chosen; `tools/check_world.py` lists them.
 - **Not yet tested inside WorkAdventure.** The script is tested against a stand-in (`tools/test_room_script.mjs`); the first real test is after the upload.
 
 ## Licences

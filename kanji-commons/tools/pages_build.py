@@ -30,13 +30,19 @@ IDX = json.load(open(f"{SP}/tools/prefab_index.json"))
 def prefabs():
     """id -> (image path, collision grid, depthOffset) from the cached WA collections and our own."""
     out = {}
-    for coll in glob.glob(f"{SP}/wa-cache/lib/**/collection.json", recursive=True) + glob.glob(f"{K}/public/*/collection.json"):
+    # some of WA's collections have other file names (LimeZu_Modern_Office.json), so look at every .json
+    for coll in glob.glob(f"{SP}/wa-cache/lib/**/*.json", recursive=True) + glob.glob(f"{K}/public/*/collection.json"):
         c = json.load(open(coll, encoding="utf-8"))
+        if not isinstance(c, dict) or "collectionName" not in c:
+            continue
         for e in c.get("collection", []):
             pid = e.get("id") or f"{c['collectionName']}:{e['name']}:{e['color']}:{e['direction']}"
             out[pid] = (os.path.join(os.path.dirname(coll), e["imagePath"]), e.get("collisionGrid"), e.get("depthOffset", 0))
     for pid, path in IDX.items():
-        out.setdefault(pid, (path, None, 0))
+        if pid not in out:
+            out[pid] = (path, None, 0)
+        elif not os.path.exists(out[pid][0]):
+            out[pid] = (path, *out[pid][1:])
     return out
 
 

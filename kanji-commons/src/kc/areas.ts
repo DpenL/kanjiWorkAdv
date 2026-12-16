@@ -9,6 +9,8 @@ export interface KcArea {
     y: number;
     width: number;
     height: number;
+    /** Name of the table's Jitsi call (GitHub Pages edition only). */
+    jitsiRoom?: string;
 }
 
 let cache: KcArea[] | undefined;
@@ -26,7 +28,8 @@ async function tiledAreas(): Promise<KcArea[]> {
         for (const o of layer.objects || []) {
             if ((o.type || o.class) !== "area" || !o.name) continue;
             const d = (o.properties || []).find((p) => p.name === "description");
-            out.push({ name: o.name, description: String(d?.value ?? ""), x: o.x, y: o.y, width: o.width, height: o.height });
+            const j = (o.properties || []).find((p) => p.name === "jitsiRoom");
+            out.push({ name: o.name, description: String(d?.value ?? ""), x: o.x, y: o.y, width: o.width, height: o.height, jitsiRoom: j ? String(j.value) : undefined });
         }
     }
     return out;
